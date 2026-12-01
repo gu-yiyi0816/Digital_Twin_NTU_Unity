@@ -1,0 +1,91 @@
+南通大学交通数字孪生研究平台 · 开始使用
+
+一、打开平台
+现在双击：
+F:\Unity\Research\NTUTrafficTwin\Build\NTU_TrafficResearch.exe
+
+这是独立研究程序，不需要打开原智慧校园工程。
+独立Unity工程位于：F:\Unity\Research\NTUTrafficTwin\UnityProject
+平台使用项目恢复路网与合成需求；未接入校方实时路况、车牌或真实车辆轨迹接口。
+
+二、做一次实验
+先点击“连接 / 启动实验服务”，等待右上角显示“本机 SUMO 服务已连接”。
+选择场景（日常通行/集中到校/局部道路受限）、策略（固定路径/旅行时间绕行）与seed，然后点击“开始实验”。
+建议先用seed 20261105。打开界面本身不会启动SUMO；“开始实验”才会启动自己的实例。
+需要对照SUMO官方界面时，开始前把“SUMO 界面：关闭”切换为“开启”。实验开始后桌面出现SUMO窗口，与工作台由同一桥接服务逐步推进，朝向与工作台一致；工作台跟随车辆时，该窗口跟踪同一辆车。请用工作台按钮结束实验，直接关闭SUMO窗口会使本次实验以错误状态结束。
+可暂停、单步、继续、调整倍速。倍速调整不改变场景固定仿真步长。
+重置会保存旧run，再建立新run；不会覆盖之前的实验结果。
+结束时点击停止或关闭程序。程序仅清理自己创建的桥接服务与SUMO；连接既有服务时不关闭别人的服务。
+
+三、结果在哪里
+每次实验：F:\Unity\Research\NTUTrafficTwin\runs\对应runId
+包含manifest.json、metrics.csv、tripinfo.xml、summary.xml、results.json及trip_cohorts.csv。
+共享的内容哈希输入归档在inputs目录，避免每次重复存储相同路网。
+正常截止时仍在路上的车辆单列为“在途”，不能当成已完成；未出发需求另列。
+完成车均值为0且completedMetricsValid=false时，表示没有有效完成样本，不是0秒通行。
+
+四、复跑三seed配对实验
+在PowerShell执行下面一整行：
+& "C:\Users\ThinkPad\AppData\Local\Programs\Python\Python312\python.exe" "F:\Unity\Research\NTUTrafficTwin\batch.py" --scenario event --seeds 20261105 20261106 20261107 --strategies baseline travel_time_reroute --speed 100
+
+脚本对每个seed分别运行两种策略，使用相同输入和1800秒观察窗口；预计需要数分钟。
+对照结果保存在reports\paired_时间目录。不同场景需求总量不同，不能直接跨场景归因算法收益。
+比较时先看同窗到达、在途与未出发数量。完成车辆ID队列不同，则完成车均值差仅是描述性结果。
+completedMeansAvailable表示有均值；completedMeansComparable还要求完成车辆ID队列一致。
+
+五、轨迹与复现
+需要轨迹时，在开始前点击“轨迹采样：关闭”，切换为“轨迹采样：每 1 秒”，保存trajectory.jsonl.gz。
+不记录轨迹时仍保留指标和逐车行程结果，可减少占用。
+replay.sumocfg可复现网络、需求和seed。旅行时间绕行是每30秒的TraCI干预，单独用SUMO打开该文件不会执行算法。
+完整复跑策略请使用平台或batch.py并指定manifest中的scenarioId、strategy与seed。
+本次初始配对的部分回放配置曾按实际命令行seed规范化；对应manifest保留修订时间与前后哈希，实测结果未改。
+
+六、桥接服务与软件位置
+点击研究程序的“连接 / 启动实验服务”按钮即可启动桥接；地址为http://127.0.0.1:8765，不对外网监听。
+如需独立调试，可手动执行：
+& "C:\Users\ThinkPad\AppData\Local\Programs\Python\Python312\python.exe" "F:\Unity\Research\NTUTrafficTwin\bridge.py" --port 8765
+手动启动后，按Ctrl+C可正常停止自己启动的SUMO与服务。日志位于logs\bridge.log。
+
+Python：C:\Users\ThinkPad\AppData\Local\Programs\Python\Python312\python.exe
+SUMO：D:\Program Files (x86)\Eclipse\Sumo\bin\sumo.exe
+桥接源码：F:\Unity\Research\NTUTrafficTwin\bridge.py
+指标口径：F:\Unity\Research\NTUTrafficTwin\metrics.py
+实验说明：F:\Unity\Research\NTUTrafficTwin\docs\平台定位与实验说明.md
+
+本平台用于算法调试与可复现实验。合成情景中的结果不等于真实校园交通收益，也不能作为实际驾驶导航。
+
+七、摄像头图像识别、跟踪与车流统计
+在实验运行后点击“感知控制中心”，或点击顶部“镜头 01”至“镜头 06”直接任选观察点；中心内也有“上一站 / 下一站”。
+打开控制中心会自动开启本机RGB图像分析，并把实验调整为1×，方便连续跟踪。可用“图像分析：开启 / 关闭”切换。
+画面显示图像检测框、局部跟踪ID和轨迹；右侧显示检测数、稳定轨迹、上下行首次过线数、最近仿真时间窗口车流与目标图像占用率。
+“计数线 上 / 中 / 下”改变统计位置；“重置统计”新建图像会话；换镜头、调整姿态、计数线或重开控制中心也会重新统计，旧记录保留。
+用“左 / 右 / 抬 / 俯”调整镜头，“归位”恢复默认视角。统计上下方向是图像方向，ID不跨镜头。
+“分析记录”打开runs\perception\对应会话中的predictions.jsonl、frames.csv、tracks.csv和crossings.csv。
+图像检测只读取RGB和空场景参考背景，不读取SUMO车辆ID、坐标或实例mask；“真值参照”是单独的模型查询，不能当作预测结果。
+当前采用固定背景差分和多目标关联，适用于简化车辆合成实验，尚不是经过真实道路训练的车辆语义分类模型；拥挤、遮挡、相机移动与高倍速可能影响检测和计数。
+暂停实验后使用“导出 RGB + 实例标注”，再点“打开”查看独立评估样本。
+每次样本保存在项目datasets\runId\siteId\新样本目录，包含rgb.png、instance.png与annotations.json。
+instance.png保存24位合成真值ID，只用于标注与评估，不是检测器输出；标注含可见像素框、相机K/外参和全部快照车辆。不要把mask当普通彩色照片处理。
+图像功能与统计口径详见：
+F:\Unity\Research\NTUTrafficTwin\docs\图像识别与车流统计说明.md
+实例导出、像素坐标与标定字段详见：
+F:\Unity\Research\NTUTrafficTwin\docs\路口图像感知实验说明.md
+尚未接入真实监控视频或校方安保系统，也未模拟网络时延与丢包。车辆与校园均为研究模型，不能据此宣称现实识别效果。
+
+81帧固定合成镜头里，93个达到像素门槛的目标观测全部匹配，另有75个极小目标观测排除；连续身份比较无切换，首次过线统计7与独立图像参照7一致。
+这是受控合成样本的结果，不代表全部远小目标或真实监控都达到相同准确率。详细口径与历史失败案例见新说明和reports\vision-validation.json。
+
+八、当前项目影片
+使用教程　Showcase/Deliverables/校园交通仿真_使用教程.mp4
+项目宣传　Showcase/Deliverables/校园交通仿真_项目宣传.mp4
+两部影片均配普通话女声与中英双语字幕，画面由当前工程录制，交通需求为合成数据。使用教程从安装、启动到实验配置、SUMO界面同步、路侧感知、结果文件、策略配对与二次开发逐步演示。
+
+九、查看图像评测与模型对照
+打开 Build\NTU_TrafficResearch.exe。底部“感知评测”可在启动仿真前查看已保存的合成镜头检测、过线和身份跟踪评测。
+路网渲染验证见 reports\showcase-renderer-validation.json。
+
+十、在界面运行同种子策略配对
+连接实验服务，在左侧选择场景和随机种子，打开底部“策略对照”，点击“开始配对”。工作台按完整观察窗依次运行固定路径与旅行时间绕行。
+配对锁定输入指纹和种子，界面显示各阶段进度。需要提前结束时点击“取消配对”，阶段记录保存在 runs 目录。
+完成后，对照卡片显示两种策略的已到达、在途和未出发数量及差值。只有完成车辆集合一致时才显示平均行程时间差。
+点击“打开配对报告”可查看 reports\paired_*\comparison.json，内含两个运行编号、输入指纹、观察窗及匹配校验结果。

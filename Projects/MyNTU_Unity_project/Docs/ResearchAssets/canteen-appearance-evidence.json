@@ -1,0 +1,50 @@
+{
+  "researchDate": "2026-11-05",
+  "appliesTo": "Docs/campus-research.json",
+  "updates": [
+    {
+      "id": "canteen_1",
+      "photoUrl": "https://alumni.ntu.edu.cn/upload/images/20171211/20171211155357896.jpg",
+      "photoPage": "https://alumni.ntu.edu.cn/xyh/xyh/item/?curr=1&id=141",
+      "localFile": "Docs/ResearchAssets/alumni-canteen1-night.jpg",
+      "caption": "啬园校区一食堂夜景（南通大学校友会历史照片）",
+      "sourceDate": "页面无发表日期；图像URL含20171211上传路径；拍摄日未标",
+      "confidence": "high_identity_historic_appearance",
+      "observedAppearance": "低层双翼体量，端部有高出屋面的灰色竖向墙体；玻璃大厅、外侧楼梯、水平雨棚/格架；临水。夜景绿青色受照明和白平衡影响，不作墙面实色证据。",
+      "limitations": "2026-06-29一食堂一楼阳光房招标说明约500平方米改造；2026-09-22提及在建工程。不得以2017路径照片宣称2026全部外观。",
+      "additionalSources": [
+        "https://ztb.ntu.edu.cn/cgxxgc/8332.chtml",
+        "https://bwc.ntu.edu.cn/2026/0922/c4971a299449/page.htm"
+      ]
+    },
+    {
+      "id": "canteen_2",
+      "photoUrl": "",
+      "photoPage": "https://eic.fy.edu.tw/var/file/62/1062/img/2224/780969580.pdf",
+      "localFile": "Docs/ResearchAssets/canteen2-exterior-reference.jpg",
+      "originalExtract": "Docs/ResearchAssets/fuying-p2-photo-002.jpg",
+      "caption": "啬园校区第二食堂（辅英科技大学官网保存的南通大学校区介绍PDF，第2页）",
+      "sourceDate": "PDF创建/修改元数据均为2023-11-06 15:32:21，网页发表日期及照片拍摄日未标",
+      "campusEvidence": "PDF首页标题为南通大学啬园校区；第2页外观照片旁明确标第二食堂；同页图书馆与西操场照片也符合啬园校区。末页留南通大学港澳台办咨询信息。",
+      "confidence": "high_identity_supported_by_ntu_2024_context_photo",
+      "observedAppearance": "浅灰白横向墙带、大面积蓝灰玻璃、中央拱形玻璃门厅；白色竖柱和室外台阶；屋顶水平格架。右侧景石属于照片中的前景，精确位置和形状未测量。",
+      "additionalSources": [
+        "https://hqbzb.ntu.edu.cn/2024/1227/c2679a258245/page.htm"
+      ],
+      "ntuCrossCheck": {
+        "photoUrl": "https://hqbzb.ntu.edu.cn/_upload/article/images/01/b1/c9e0377d4f87b3c60c5cbe28cc08/3f1830d3-4534-45f4-b39a-efbe795d381d.jpg",
+        "localFile": "Docs/ResearchAssets/logistics-canteen2-square-2024.jpg",
+        "evidence": "后勤正文写2024-11-29啬园校区第二食堂广场活动；合影背景蓝灰玻璃与白色水平带符合PDF外观。",
+        "sourceDate": "页面显示2024-12-01，URL含2024/1227；采用页面显示日期，活动日期11-29",
+        "photoScope": "partial-facade-context"
+      },
+      "limitations": "PDF由另一所大学官网托管，是校区介绍材料而非当前建筑测绘。仅用于外观参考；不沿用PDF里学校总食堂数量、商户和开放状态为现时数据。"
+    }
+  ],
+  "rejectedEvidence": [
+    {
+      "localFile": "Docs/ResearchAssets/alumni-canteen1-south-bridge.jpg",
+      "reason": "图题仅说明第一食堂南侧小桥，不能把桥后高层建筑认成第一食堂主体；不作为食堂立面依据。"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "status": "published_and_verified",
+  "release": {
+    "id": 437962003,
+    "html_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/tag/v0.3.0",
+    "draft": false,
+    "tag_name": "v0.3.0",
+    "target_commitish": "76c223cee0c7133565141b78eacf4c8679cad838",
+    "published_at": "2026-11-08T01:30:44Z"
+  },
+  "repository": {
+    "account": "guyiyi0816-jpg",
+    "repository": "https://github.com/guyiyi0816-jpg/NTUWirelessLab",
+    "private": true,
+    "branch": "feature/coherent-channel-engine",
+    "sourceCommit": "76c223cee0c7133565141b78eacf4c8679cad838",
+    "mainCommit": "821ce743be62e737ecf929d5c6f9510a0fdb74b4",
+    "tree": "05bd4e6c4a65963a4ce910e864b0c4c3758b27df",
+    "releaseExists": true,
+    "tagExists": true
+  },
+  "checks": {
+    "localZipCrc": true,
+    "sourceMatchesPinnedGitTree": true,
+    "remoteAssetDigestsAndSizes": true,
+    "tagMatchesSourceCommit": true,
+    "mainUnchanged": true,
+    "privateUnchanged": true,
+    "machineConfigsExcluded": true,
+    "oldPackagesPreserved": true
+  },
+  "assets": [
+    {
+      "id": 722517540,
+      "name": "NTUWirelessLab-v0.3.0-Showcase.mp4",
+      "label": "Unity × SUMO｜南通大学数字孪生无线通信交互平台",
+      "state": "uploaded",
+      "size": 30045127,
+      "digest": "sha256:60935a12d401b923e7a05eec8016412b495bc8c0419c78a0e3534cb88e1aea2a",
+      "browser_download_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/download/v0.3.0/NTUWirelessLab-v0.3.0-Showcase.mp4"
+    },
+    {
+      "id": 722516787,
+      "name": "NTUWirelessLab-v0.3.0-Source.zip",
+      "label": "",
+      "state": "uploaded",
+      "size": 31524614,
+      "digest": "sha256:1b965551fd4c86cbc37b5cd681a2602f8296051059c7543ca470ffddb21d8f78",
+      "browser_download_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/download/v0.3.0/NTUWirelessLab-v0.3.0-Source.zip"
+    },
+    {
+      "id": 722517084,
+      "name": "NTUWirelessLab-v0.3.0-Windows.zip",
+      "label": "",
+      "state": "uploaded",
+      "size": 53800356,
+      "digest": "sha256:0bf52eb327d1e984b9f1eeb63485a03b16753114d4be6dbd899893e93e751a09",
+      "browser_download_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/download/v0.3.0/NTUWirelessLab-v0.3.0-Windows.zip"
+    },
+    {
+      "id": 722517502,
+      "name": "PACKAGE-README.txt",
+      "label": "",
+      "state": "uploaded",
+      "size": 3834,
+      "digest": "sha256:8fb465140a4e3c2ec6a66105ba69fba0b55d5d1aed3f4531a41fc2ecf76246b4",
+      "browser_download_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/download/v0.3.0/PACKAGE-README.txt"
+    },
+    {
+      "id": 722517462,
+      "name": "release-manifest.json",
+      "label": "",
+      "state": "uploaded",
+      "size": 94807,
+      "digest": "sha256:bd6f6d89e8744e3d1abe84e6f14e159ccaa82fc2363f8e71f80d61ab3e1c6bd0",
+      "browser_download_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/download/v0.3.0/release-manifest.json"
+    },
+    {
+      "id": 722517766,
+      "name": "SHA256SUMS.txt",
+      "label": "",
+      "state": "uploaded",
+      "size": 478,
+      "digest": "sha256:b0abd70ffbec7f810cf6d4417cced4a555a5d4dc61c2f98af67094916a4cf243",
+      "browser_download_url": "https://github.com/guyiyi0816-jpg/NTUWirelessLab/releases/download/v0.3.0/SHA256SUMS.txt"
+    }
+  ],
+  "buildAssemblyCSharpSha256": "49b31661d1df06d2f1a2a2115ce6547249d728ae1a6a63e83ab777d876c4b986",
+  "fullReport": "F:\\Unity\\Releases\\NTUWirelessLab\\2026-11-07-v0.3.0\\_ops\\release-publish-report.json",
+  "previousPackageBackup": "_backup/pre-manual-ca71799"
+}

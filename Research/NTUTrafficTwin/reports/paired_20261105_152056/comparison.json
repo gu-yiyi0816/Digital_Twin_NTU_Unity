@@ -1,0 +1,69 @@
+{
+  "scenarioId": "event",
+  "seeds": [
+    20261105,
+    20261106,
+    20261107
+  ],
+  "items": [
+    {
+      "seed": 20261105,
+      "strategy": "travel_time_reroute",
+      "pairValid": true,
+      "baselineRunId": "20261105_152056_event_baseline_20261105_f6358f",
+      "candidateRunId": "20261105_152154_event_travel_time_reroute_20261105_1dd644",
+      "arrivalsDifference": 1,
+      "unfinishedDifference": -1,
+      "notDepartedDifference": 0,
+      "completedMeansAvailable": true,
+      "completedCohortKnown": true,
+      "completedCohortsEqual": false,
+      "completedMeansComparable": false,
+      "durationDifference": -196.4171036204744,
+      "waitingDifference": -181.2761548064919,
+      "timeLossDifference": -205.98277902621723,
+      "warning": "Completed vehicle cohorts differ or cannot be verified. Mean differences are descriptive only, not a same-cohort treatment effect; inspect fixed-window arrivals and unfinished demand."
+    },
+    {
+      "seed": 20261106,
+      "strategy": "travel_time_reroute",
+      "pairValid": true,
+      "baselineRunId": "20261105_152252_event_baseline_20261106_667ba1",
+      "candidateRunId": "20261105_152349_event_travel_time_reroute_20261106_283607",
+      "arrivalsDifference": 2,
+      "unfinishedDifference": -2,
+      "notDepartedDifference": 0,
+      "completedMeansAvailable": true,
+      "completedCohortKnown": true,
+      "completedCohortsEqual": false,
+      "completedMeansComparable": false,
+      "durationDifference": -192.25984848484853,
+      "waitingDifference": -178.3621212121212,
+      "timeLossDifference": -202.92000000000002,
+      "warning": "Completed vehicle cohorts differ or cannot be verified. Mean differences are descriptive only, not a same-cohort treatment effect; inspect fixed-window arrivals and unfinished demand."
+    },
+    {
+      "seed": 20261107,
+      "strategy": "travel_time_reroute",
+      "pairValid": true,
+      "baselineRunId": "20261105_152446_event_baseline_20261107_1b8aa1",
+      "candidateRunId": "20261105_152541_event_travel_time_reroute_20261107_d91785",
+      "arrivalsDifference": 3,
+      "unfinishedDifference": -3,
+      "notDepartedDifference": 0,
+      "completedMeansAvailable": true,
+      "completedCohortKnown": true,
+      "completedCohortsEqual": false,
+      "completedMeansComparable": false,
+      "durationDifference": -223.64559386973178,
+      "waitingDifference": -210.92452107279695,
+      "timeLossDifference": -233.995478927203,
+      "warning": "Completed vehicle cohorts differ or cannot be verified. Mean differences are descriptive only, not a same-cohort treatment effect; inspect fixed-window arrivals and unfinished demand."
+    }
+  ],
+  "interpretation": "Differences are candidate minus baseline. Completed-only means may have different censored cohorts; inspect arrivals, unfinished and not-departed counts together. No automatic claim of improvement or real-world validity.",
+  "aggregationRevision": 2,
+  "aggregationUpdatedAt": "2026-11-05T07:31:49.704071+00:00",
+  "previousAggregationSha256": "82ed5b9a4948825b2421d27076d08d0604572bcd229ebc308c535cb903690f27",
+  "aggregationChange": "Compare completed vehicle ID sets explicitly. Available completed means do not imply comparable cohorts. No SUMO rerun or measured result changed."
+}

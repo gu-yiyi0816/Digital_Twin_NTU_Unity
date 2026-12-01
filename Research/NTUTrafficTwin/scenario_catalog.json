@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "seed": 20261105,
+  "scenarios": [
+    {
+      "id": "daily",
+      "name": "低流量合成日常",
+      "config": "scenarios/daily.sumocfg",
+      "network": "scenarios/ntu_research.net.xml",
+      "routes": "scenarios/daily.rou.xml",
+      "seed": 20261105,
+      "stepLength": 1,
+      "begin": 0,
+      "end": 1800,
+      "demandEnd": 600,
+      "vehicles": 120,
+      "vType": "research_car",
+      "vClass": "passenger",
+      "demandSource": "fixed-seed synthetic OD within the largest permitted passenger strongly connected component; no immediate road reversals",
+      "selectionNote": "Daily/peak volume supports a stable class demonstration. Event is a smaller, spatially concentrated stress case; absolute totals must not be compared across scenarios as policy effects.",
+      "event": null,
+      "policies": [
+        "baseline",
+        "travel_time_reroute"
+      ]
+    },
+    {
+      "id": "peak",
+      "name": "高流量合成需求",
+      "config": "scenarios/peak.sumocfg",
+      "network": "scenarios/ntu_research.net.xml",
+      "routes": "scenarios/peak.rou.xml",
+      "seed": 20261105,
+      "stepLength": 1,
+      "begin": 0,
+      "end": 1800,
+      "demandEnd": 600,
+      "vehicles": 240,
+      "vType": "research_car",
+      "vClass": "passenger",
+      "demandSource": "fixed-seed synthetic OD within the largest permitted passenger strongly connected component; no immediate road reversals",
+      "selectionNote": "Daily/peak volume supports a stable class demonstration. Event is a smaller, spatially concentrated stress case; absolute totals must not be compared across scenarios as policy effects.",
+      "event": null,
+      "policies": [
+        "baseline",
+        "travel_time_reroute"
+      ]
+    },
+    {
+      "id": "event",
+      "name": "共同瓶颈绕行实验",
+      "config": "scenarios/event.sumocfg",
+      "network": "scenarios/ntu_research.net.xml",
+      "routes": "scenarios/event.rou.xml",
+      "seed": 20261105,
+      "stepLength": 1,
+      "begin": 0,
+      "end": 1800,
+      "demandEnd": 600,
+      "vehicles": 90,
+      "vType": "research_car",
+      "vClass": "passenger",
+      "demandSource": "fixed-seed synthetic OD within the largest permitted passenger strongly connected component; no immediate road reversals",
+      "selectionNote": "Daily/peak volume supports a stable class demonstration. Event is a smaller, spatially concentrated stress case; absolute totals must not be compared across scenarios as policy effects.",
+      "event": {
+        "edgeId": "--970#3",
+        "laneIds": [
+          "--970#3_0"
+        ],
+        "begin": 150,
+        "end": 450,
+        "speed": 0.8,
+        "restoredSpeed": 6.94,
+        "implementation": "SUMO variableSpeedSign in event.add.xml; applies equally to every policy",
+        "description": "Synthetic temporary capacity restriction, not a real campus incident",
+        "bypassVerifiedRoutes": 38
+      },
+      "policies": [
+        "baseline",
+        "travel_time_reroute"
+      ]
+    }
+  ],
+  "defaultScenario": "daily",
+  "coordinateSystem": "SUMO local XY, metres in UTM zone 51N; not Unity world coordinates",
+  "limitations": [
+    "Passenger-capable lanes capped at 6.94 m/s (25 km/h) for this model only; not observed legal limits.",
+    "Recovered campus-range network. Completeness of roads outside campus has not been established.",
+    "Demand and vehicle parameters are synthetic. Results are model outputs, not live measurements.",
+    "Original lane permissions and connections are preserved. Routes use only the 300-edge main passenger component.",
+    "Automatic teleports are disabled; unfinished and not-yet-departed demand must be reported, not silently dropped."
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "validatedUtc": "2026-11-05T08:18:24.927114+00:00",
+  "captureDirectory": "F:\\Unity\\Research\\NTUTrafficTwin\\datasets\\20261105_161706_peak_baseline_20261105_f60e20\\OBS_02\\t_000151.000_r155_20261105_081723_063_6bbc3331",
+  "readOnlyCaptureAudit": true,
+  "validator": "Python stdlib PNG CRC/filter decoder and independent matrix/pixel arithmetic",
+  "checks": [
+    {
+      "name": "Images and calibration have 960x540 resolution",
+      "pass": true
+    },
+    {
+      "name": "RGB contains nonblack varied scene pixels",
+      "pass": true,
+      "detail": {
+        "uniqueRGBColors": 22599
+      }
+    },
+    {
+      "name": "Each vehicle has unique nonzero instance ID",
+      "pass": true
+    },
+    {
+      "name": "Vehicle identities unique",
+      "pass": true
+    },
+    {
+      "name": "Mask includes actual vehicle pixels",
+      "pass": true
+    },
+    {
+      "name": "All mask IDs belong to annotation mapping",
+      "pass": true,
+      "detail": {
+        "unknownIds": []
+      }
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0000",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0000",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0001",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0001",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0002",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0002",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0003",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0003",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0004",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0004",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0005",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0005",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0006",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0006",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0007",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0007",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0008",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0008",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0009",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0009",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0010",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0010",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0012",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0012",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0013",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0013",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0014",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0014",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0015",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0015",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0016",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0016",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0017",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0017",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0018",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0018",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0019",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0019",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0020",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0020",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0021",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0021",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0022",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0022",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0023",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0023",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0024",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0024",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0025",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0025",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0026",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0026",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0027",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0027",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0028",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0028",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0029",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0029",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0030",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0030",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0031",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0031",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0032",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0032",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0033",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0033",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0034",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0034",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0035",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0035",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0036",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0036",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0037",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0037",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0038",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0038",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0039",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0039",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0040",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0040",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0041",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0041",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0042",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0042",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0043",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0043",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0044",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0044",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0045",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0045",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0046",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0046",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0047",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0047",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0048",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0048",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0049",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0049",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0050",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0050",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0051",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0051",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0052",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0052",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0053",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0053",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0054",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0054",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0055",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0055",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0056",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0056",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0057",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0057",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0058",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0058",
+      "pass": true
+    },
+    {
+      "name": "Exact mask pixels and box: peak_0059",
+      "pass": true
+    },
+    {
+      "name": "Instance byte encoding: peak_0059",
+      "pass": true
+    },
+    {
+      "name": "Aggregate image counts match annotations",
+      "pass": true
+    },
+    {
+      "name": "Finite calibration arrays of expected sizes",
+      "pass": true
+    },
+    {
+      "name": "Camera extrinsics are inverse transforms",
+      "pass": true,
+      "detail": {
+        "maximumAbsoluteError": 5.389086481955019e-06
+      }
+    },
+    {
+      "name": "OpenCV extrinsics flip camera Y and Z",
+      "pass": true,
+      "detail": {
+        "maximumAbsoluteError": 0.0
+      }
+    },
+    {
+      "name": "K principal point has pixel-center convention",
+      "pass": true
+    },
+    {
+      "name": "K and Unity projection agree for three camera-space probes",
+      "pass": true,
+      "detail": {
+        "maximumErrorPixels": 7.629395781805215e-07,
+        "probes": [
+          {
+            "unityProjectionPixels": [
+              479.4999530113064,
+              269.5000601574782
+            ],
+            "openCvKPixels": [
+              479.4999530113071,
+              269.5000601574786
+            ],
+            "errorPixels": 7.389644451905042e-13
+          },
+          {
+            "unityProjectionPixels": [
+              527.4999504269744,
+              245.50004507201794
+            ],
+            "openCvKPixels": [
+              527.4999496640354,
+              245.50004491704613
+            ],
+            "errorPixels": 7.62938952902914e-07
+          },
+          {
+            "unityProjectionPixels": [
+              431.50000543470793,
+              301.5000100400362
+            ],
+            "openCvKPixels": [
+              431.5000061976475,
+              301.5000102466658
+            ],
+            "errorPixels": 7.629395781805215e-07
+          }
+        ]
+      }
+    },
+    {
+      "name": "Capture provenance and display scale explicit",
+      "pass": true
+    },
+    {
+      "name": "Repeat capture has a distinct output directory",
+      "pass": true
+    },
+    {
+      "name": "Repeat uses the same frozen SUMO snapshot",
+      "pass": true
+    },
+    {
+      "name": "Repeat uses the same camera calibration and site",
+      "pass": true
+    },
+    {
+      "name": "Repeat instance PNG is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "Repeat instance IDs, visible counts and boxes identical",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "runId": "20261105_161706_peak_baseline_20261105_f60e20",
+  "revision": 155,
+  "simulationTime": 151.0,
+  "sha256": {
+    "rgb": "5e08de537b9509078b3425ea685dc57d6fdbf5ea94c664d87c22cba6f972c031",
+    "instance": "712a62e571e053a9f13306ec66fd1edea2e00b9ca1dfbdac2cc0603ee398b469",
+    "annotations": "1e294e78c7633809241d4febbc949ad544db86159842e72d69d508074f4f159d"
+  },
+  "repeatCapture": {
+    "directory": "F:\\Unity\\Research\\NTUTrafficTwin\\datasets\\20261105_161706_peak_baseline_20261105_f60e20\\OBS_02\\t_000151.000_r155_20261105_081723_788_8a408bf5",
+    "instanceSha256": "712a62e571e053a9f13306ec66fd1edea2e00b9ca1dfbdac2cc0603ee398b469",
+    "rgbSha256": "5e08de537b9509078b3425ea685dc57d6fdbf5ea94c664d87c22cba6f972c031",
+    "rgbByteIdentical": true,
+    "unityFrame": 1021,
+    "capturedUtc": "2026-11-05T08:17:23.6952515Z"
+  },
+  "summary": {
+    "snapshotVehicles": 59,
+    "maskVisibleVehicles": 3,
+    "foregroundPixels": 5919,
+    "rgbUniqueColors": 22599,
+    "imageWidth": 960,
+    "imageHeight": 540
+  },
+  "limits": [
+    "No claim of real-camera or AI accuracy.",
+    "Masks label current enlarged proxy geometry with the documented opaque-geometry occlusion rule.",
+    "Matrix consistency and exact PNG annotation agreement do not establish survey-grade calibration.",
+    "No automated image feature matching is used to infer cross-pass registration; synchronous renderer capture enforces the common snapshot and camera."
+  ],
+  "passed": true,
+  "passCount": 136,
+  "checkCount": 136
+}

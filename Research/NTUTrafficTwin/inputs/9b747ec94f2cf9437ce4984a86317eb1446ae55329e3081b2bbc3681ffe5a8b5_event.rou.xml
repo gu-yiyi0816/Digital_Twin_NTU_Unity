@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="research_car" vClass="passenger" maxSpeed="6.94" accel="1.5" decel="4.5" sigma="0.35" length="4.5" minGap="2.5" tau="1.0" speedFactor="1.0" speedDev="0" />
+    <vehicle id="event_0000" type="research_car" depart="0.000" departLane="best" departSpeed="0">
+        <route edges="-66#0 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 -966#4" />
+    </vehicle>
+    <vehicle id="event_0001" type="research_car" depart="6.667" departLane="best" departSpeed="0">
+        <route edges="-308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --970#1 --970#0" />
+    </vehicle>
+    <vehicle id="event_0002" type="research_car" depart="13.333" departLane="best" departSpeed="0">
+        <route edges="--203 -209 --242 -239 -243 -18 --834 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0 -950#1 -173#1" />
+    </vehicle>
+    <vehicle id="event_0003" type="research_car" depart="20.000" departLane="best" departSpeed="0">
+        <route edges="--308#5 --308#3 --308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 --1068" />
+    </vehicle>
+    <vehicle id="event_0004" type="research_car" depart="26.667" departLane="best" departSpeed="0">
+        <route edges="--1049 --103#2 -1037#0 -1037#1 -970#2 -970#3 -970#4 -966#0 -966#1 -966#2 -966#3 --317#1 --317#0 -313#0 -313#1 -313#2" />
+    </vehicle>
+    <vehicle id="event_0005" type="research_car" depart="33.333" departLane="best" departSpeed="0">
+        <route edges="-317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0 --918#1 --918#0" />
+    </vehicle>
+    <vehicle id="event_0006" type="research_car" depart="40.000" departLane="best" departSpeed="0">
+        <route edges="--60#0 --1060 --72#1 --313#4 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013" />
+    </vehicle>
+    <vehicle id="event_0007" type="research_car" depart="46.667" departLane="best" departSpeed="0">
+        <route edges="--60#0 --1060 --72#1 --313#4 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0" />
+    </vehicle>
+    <vehicle id="event_0008" type="research_car" depart="53.333" departLane="best" departSpeed="0">
+        <route edges="--159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869" />
+    </vehicle>
+    <vehicle id="event_0009" type="research_car" depart="60.000" departLane="best" departSpeed="0">
+        <route edges="--857#1 --857#0 --966#6 --966#5 --966#4 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 --1068" />
+    </vehicle>
+    <vehicle id="event_0010" type="research_car" depart="66.667" departLane="best" departSpeed="0">
+        <route edges="--827#1 -796#1 --120#0 --39 -128#0 -128#1 -128#2 -128#3 -942#1 --918#0 --904#3 --904#2 --904#1 --904#0 --159#3 --928#2 --928#1" />
+    </vehicle>
+    <vehicle id="event_0011" type="research_car" depart="73.333" departLane="best" departSpeed="0">
+        <route edges="-928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013 -361#1" />
+    </vehicle>
+    <vehicle id="event_0012" type="research_car" depart="80.000" departLane="best" departSpeed="0">
+        <route edges="-308#1 -308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 --245" />
+    </vehicle>
+    <vehicle id="event_0013" type="research_car" depart="86.667" departLane="best" departSpeed="0">
+        <route edges="-1031#0 -1031#1 -103#0 --7#1 --238#1 -1037#1 -970#2 -970#3 -970#4 -966#0 -966#1 -966#2 -966#3 --317#1 --317#0 -313#0 -313#1 -313#2 -313#3 -313#4 -72#1 --811 --1059 --48#2 --48#1 --48#0" />
+    </vehicle>
+    <vehicle id="event_0014" type="research_car" depart="93.333" departLane="best" departSpeed="0">
+        <route edges="--904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013 --361#0" />
+    </vehicle>
+    <vehicle id="event_0015" type="research_car" depart="100.000" departLane="best" departSpeed="0">
+        <route edges="--313#2 --313#1 --313#0 -308#1 -308#2 -308#3 -308#5 -308#6 -928#1 -928#2 -159#3 -159#4 -904#1 -904#2 -904#3 -904#4 --942#1 --942#0 --128#2 --128#1 --173#3" />
+    </vehicle>
+    <vehicle id="event_0016" type="research_car" depart="106.667" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3 -12 --104 --215" />
+    </vehicle>
+    <vehicle id="event_0017" type="research_car" depart="113.333" departLane="best" departSpeed="0">
+        <route edges="--313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0 --918#1" />
+    </vehicle>
+    <vehicle id="event_0018" type="research_car" depart="120.000" departLane="best" departSpeed="0">
+        <route edges="--60#0 --1060 --72#1 --313#4 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013" />
+    </vehicle>
+    <vehicle id="event_0019" type="research_car" depart="126.667" departLane="best" departSpeed="0">
+        <route edges="-1024 -1068 --85 -869 -1031#0" />
+    </vehicle>
+    <vehicle id="event_0020" type="research_car" depart="133.333" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3 -12 --104 --215" />
+    </vehicle>
+    <vehicle id="event_0021" type="research_car" depart="140.000" departLane="best" departSpeed="0">
+        <route edges="--159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --238#0 -1053 --350#0" />
+    </vehicle>
+    <vehicle id="event_0022" type="research_car" depart="146.667" departLane="best" departSpeed="0">
+        <route edges="--238#2 --238#1 -1037#1 -970#2 -970#3 -970#4 -966#0 -966#1 -966#2" />
+    </vehicle>
+    <vehicle id="event_0023" type="research_car" depart="153.333" departLane="best" departSpeed="0">
+        <route edges="--966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 --1068" />
+    </vehicle>
+    <vehicle id="event_0024" type="research_car" depart="160.000" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0025" type="research_car" depart="166.667" departLane="best" departSpeed="0">
+        <route edges="--308#5 --308#3 --308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0026" type="research_car" depart="173.333" departLane="best" departSpeed="0">
+        <route edges="--918#1 --918#0 --904#3 --904#2 --904#1 --904#0 --159#3 --928#2 --928#1 --928#0 --308#5 --308#3 --308#2 --308#1 -313#0 -313#1 -313#2 -313#3 -313#4 -72#1" />
+    </vehicle>
+    <vehicle id="event_0027" type="research_car" depart="180.000" departLane="best" departSpeed="0">
+        <route edges="-928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013 -361#1" />
+    </vehicle>
+    <vehicle id="event_0028" type="research_car" depart="186.667" departLane="best" departSpeed="0">
+        <route edges="--857#1 --857#0 --966#6 --966#5 --966#4 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 --1068" />
+    </vehicle>
+    <vehicle id="event_0029" type="research_car" depart="193.333" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0030" type="research_car" depart="200.000" departLane="best" departSpeed="0">
+        <route edges="-308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0" />
+    </vehicle>
+    <vehicle id="event_0031" type="research_car" depart="206.667" departLane="best" departSpeed="0">
+        <route edges="--120#0 --39 -128#0 -128#1 -128#2 -128#3 -942#1 -918#1 --950#0 -970#0 -970#1 -970#2 -970#3 -970#4 -966#0 -966#1 -966#2 -966#3 -966#4 -966#5" />
+    </vehicle>
+    <vehicle id="event_0032" type="research_car" depart="213.333" departLane="best" departSpeed="0">
+        <route edges="--159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3 --1057" />
+    </vehicle>
+    <vehicle id="event_0033" type="research_car" depart="220.000" departLane="best" departSpeed="0">
+        <route edges="-60#2 -198#0 -815#1 -48#1 -48#2 --61 --1060 --72#1 --72#0 --243 --239 -242 -215 -107" />
+    </vehicle>
+    <vehicle id="event_0034" type="research_car" depart="226.667" departLane="best" departSpeed="0">
+        <route edges="--242 -239 -243 -18 --834 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0035" type="research_car" depart="233.333" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0036" type="research_car" depart="240.000" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0037" type="research_car" depart="246.667" departLane="best" departSpeed="0">
+        <route edges="--1096 -806 --1049 --103#2 --103#1 --103#0 --1031#1" />
+    </vehicle>
+    <vehicle id="event_0038" type="research_car" depart="253.333" departLane="best" departSpeed="0">
+        <route edges="-173#1 -173#2 -173#3 --128#0 -39 -120#0 -120#1 --251 -249" />
+    </vehicle>
+    <vehicle id="event_0039" type="research_car" depart="260.000" departLane="best" departSpeed="0">
+        <route edges="--970#2 --1037#1 -238#1 -7#1 --103#0 --1031#1 --1031#0" />
+    </vehicle>
+    <vehicle id="event_0040" type="research_car" depart="266.667" departLane="best" departSpeed="0">
+        <route edges="--308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3" />
+    </vehicle>
+    <vehicle id="event_0041" type="research_car" depart="273.333" departLane="best" departSpeed="0">
+        <route edges="-317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070" />
+    </vehicle>
+    <vehicle id="event_0042" type="research_car" depart="280.000" departLane="best" departSpeed="0">
+        <route edges="-806 --1049 --103#2 -1037#0 -1037#1 -970#2 -970#3 -970#4 -966#0 -966#1 -966#2 -966#3 --317#1" />
+    </vehicle>
+    <vehicle id="event_0043" type="research_car" depart="286.667" departLane="best" departSpeed="0">
+        <route edges="-107 -1043 -1037#1 --970#1 --970#0 -950#0 -950#1 -173#1" />
+    </vehicle>
+    <vehicle id="event_0044" type="research_car" depart="293.333" departLane="best" departSpeed="0">
+        <route edges="--326 -1071#1 -103#0 --7#1 --238#1 -1037#1 -970#2 -970#3 -970#4 -891#0 -891#1 -891#2 -891#3 -159#1 -439#0 -439#1 --928#1 --928#0 --308#5" />
+    </vehicle>
+    <vehicle id="event_0045" type="research_car" depart="300.000" departLane="best" departSpeed="0">
+        <route edges="--1049 --103#2 --103#1 --7#1 --7#0 --970#0 -950#0 --918#1 --942#1 --942#0 --128#2 --128#1 --128#0 -39 -120#0 -120#1 -831#1" />
+    </vehicle>
+    <vehicle id="event_0046" type="research_car" depart="306.667" departLane="best" departSpeed="0">
+        <route edges="--966#5 --966#4 --317#1 --317#0 -308#1 -308#2 -308#3 -308#5 -308#6" />
+    </vehicle>
+    <vehicle id="event_0047" type="research_car" depart="313.333" departLane="best" departSpeed="0">
+        <route edges="--861 --12 --1049 --103#2 -1037#0 -1037#1 -970#2" />
+    </vehicle>
+    <vehicle id="event_0048" type="research_car" depart="320.000" departLane="best" departSpeed="0">
+        <route edges="-66#0 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 -81" />
+    </vehicle>
+    <vehicle id="event_0049" type="research_car" depart="326.667" departLane="best" departSpeed="0">
+        <route edges="--308#5 --308#3 --308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0050" type="research_car" depart="333.333" departLane="best" departSpeed="0">
+        <route edges="--1064#0 --238#2 -7#1 --103#0 --1031#1" />
+    </vehicle>
+    <vehicle id="event_0051" type="research_car" depart="340.000" departLane="best" departSpeed="0">
+        <route edges="-215 -104 --12 --1049 --103#2 --103#1 --7#1 --7#0 --970#0 -950#0 --918#1 --942#1 --942#0 --128#2 --128#1 --128#0 --36" />
+    </vehicle>
+    <vehicle id="event_0052" type="research_car" depart="346.667" departLane="best" departSpeed="0">
+        <route edges="--159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --238#0 -1053 -350#1" />
+    </vehicle>
+    <vehicle id="event_0053" type="research_car" depart="353.333" departLane="best" departSpeed="0">
+        <route edges="--904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013 --361#0" />
+    </vehicle>
+    <vehicle id="event_0054" type="research_car" depart="360.000" departLane="best" departSpeed="0">
+        <route edges="-928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 -1013 -361#1" />
+    </vehicle>
+    <vehicle id="event_0055" type="research_car" depart="366.667" departLane="best" departSpeed="0">
+        <route edges="--313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0 --918#1" />
+    </vehicle>
+    <vehicle id="event_0056" type="research_car" depart="373.333" departLane="best" departSpeed="0">
+        <route edges="--313#1 --313#0 -308#1 -308#2 -308#3 -308#5 -308#6 -928#1 -928#2 -159#3 -159#4 -904#1" />
+    </vehicle>
+    <vehicle id="event_0057" type="research_car" depart="380.000" departLane="best" departSpeed="0">
+        <route edges="-1031#0 -1031#1 -103#0 --7#1 --238#1 -1037#1 -970#2 -970#3 -970#4 -966#0 -966#1 -966#2 -966#3 --317#1 --317#0 --308#0 --857#1 --857#0 --966#6" />
+    </vehicle>
+    <vehicle id="event_0058" type="research_car" depart="386.667" departLane="best" departSpeed="0">
+        <route edges="--317#0 -308#1 -308#2 -308#3 -308#5 -308#6 -928#1" />
+    </vehicle>
+    <vehicle id="event_0059" type="research_car" depart="393.333" departLane="best" departSpeed="0">
+        <route edges="--203 -209 --242 -239 -243 -18 --834 --313#3 --313#2 --313#1 --313#0 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0 -950#1 -173#1" />
+    </vehicle>
+    <vehicle id="event_0060" type="research_car" depart="400.000" departLane="best" departSpeed="0">
+        <route edges="-817#1 -249 -796#1 --120#0 --39 --36 --842 --1068 --1064#1 --1064#0" />
+    </vehicle>
+    <vehicle id="event_0061" type="research_car" depart="406.667" departLane="best" departSpeed="0">
+        <route edges="-317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070" />
+    </vehicle>
+    <vehicle id="event_0062" type="research_car" depart="413.333" departLane="best" departSpeed="0">
+        <route edges="-103#3 -12 --104 --215 --242 -239 -243 -18 --834 --313#3 --313#2 --313#1" />
+    </vehicle>
+    <vehicle id="event_0063" type="research_car" depart="420.000" departLane="best" departSpeed="0">
+        <route edges="--950#0 -970#0 -7#0 -7#1 --103#0" />
+    </vehicle>
+    <vehicle id="event_0064" type="research_car" depart="426.667" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1031#1 --1031#0" />
+    </vehicle>
+    <vehicle id="event_0065" type="research_car" depart="433.333" departLane="best" departSpeed="0">
+        <route edges="--308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3" />
+    </vehicle>
+    <vehicle id="event_0066" type="research_car" depart="440.000" departLane="best" departSpeed="0">
+        <route edges="-1031#0 -1031#1 -103#0 -103#1 -103#2 -103#3 -12 --104 --215" />
+    </vehicle>
+    <vehicle id="event_0067" type="research_car" depart="446.667" departLane="best" departSpeed="0">
+        <route edges="--242 -239 -243 -18 --834 --313#3 --313#2 --313#1 --313#0 -308#1 -308#2 -308#3 -308#5 -308#6 -928#1 -928#2 -159#3 -159#4 -904#1 -904#2 -904#3 -904#4 --942#1 --942#0 --128#2 --128#1 --173#3" />
+    </vehicle>
+    <vehicle id="event_0068" type="research_car" depart="453.333" departLane="best" departSpeed="0">
+        <route edges="--308#5 --308#3 --308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1024" />
+    </vehicle>
+    <vehicle id="event_0069" type="research_car" depart="460.000" departLane="best" departSpeed="0">
+        <route edges="--173#0 --950#0 -970#0 -7#0 -7#1 -103#1 -103#2" />
+    </vehicle>
+    <vehicle id="event_0070" type="research_car" depart="466.667" departLane="best" departSpeed="0">
+        <route edges="--970#2 --1037#1 -238#1 -238#2 -1064#0 -1064#1 -1068" />
+    </vehicle>
+    <vehicle id="event_0071" type="research_car" depart="473.333" departLane="best" departSpeed="0">
+        <route edges="--857#1 --857#0 --966#6 --966#5 --966#4 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1031#1 --1031#0" />
+    </vehicle>
+    <vehicle id="event_0072" type="research_car" depart="480.000" departLane="best" departSpeed="0">
+        <route edges="--904#1 --904#0 --159#3 --159#2 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -238#2 -1064#0 --1017" />
+    </vehicle>
+    <vehicle id="event_0073" type="research_car" depart="486.667" departLane="best" departSpeed="0">
+        <route edges="-308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3 --1057 --340#0" />
+    </vehicle>
+    <vehicle id="event_0074" type="research_car" depart="493.333" departLane="best" departSpeed="0">
+        <route edges="--966#0 --970#4 --970#3 --970#2 --1037#1 --238#0" />
+    </vehicle>
+    <vehicle id="event_0075" type="research_car" depart="500.000" departLane="best" departSpeed="0">
+        <route edges="-308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0" />
+    </vehicle>
+    <vehicle id="event_0076" type="research_car" depart="506.667" departLane="best" departSpeed="0">
+        <route edges="--308#5 --308#3 --308#2 --308#1 -317#0 -317#1 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1031#1" />
+    </vehicle>
+    <vehicle id="event_0077" type="research_car" depart="513.333" departLane="best" departSpeed="0">
+        <route edges="--313#1 --313#0 -308#1 -308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1" />
+    </vehicle>
+    <vehicle id="event_0078" type="research_car" depart="520.000" departLane="best" departSpeed="0">
+        <route edges="-308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --1037#1 --1037#0 -103#2 -103#3 --1057 --340#0" />
+    </vehicle>
+    <vehicle id="event_0079" type="research_car" depart="526.667" departLane="best" departSpeed="0">
+        <route edges="--60#0 --1060 --72#1 --313#4 --313#3 --313#2 --313#1 --313#0 -308#1 -308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1" />
+    </vehicle>
+    <vehicle id="event_0080" type="research_car" depart="533.333" departLane="best" departSpeed="0">
+        <route edges="-857#2 -317#0 -317#1 -966#4 -966#5 -966#6" />
+    </vehicle>
+    <vehicle id="event_0081" type="research_car" depart="540.000" departLane="best" departSpeed="0">
+        <route edges="-103#3 -12 --104 --215 --242 -239 -243 -839 -72#1" />
+    </vehicle>
+    <vehicle id="event_0082" type="research_car" depart="546.667" departLane="best" departSpeed="0">
+        <route edges="--966#6 --966#5 --966#4 --317#1 --317#0 -313#0 -313#1 -313#2 -313#3 -66#1 --18 --243 --239 -242 -215 -104 -861" />
+    </vehicle>
+    <vehicle id="event_0083" type="research_car" depart="553.333" departLane="best" departSpeed="0">
+        <route edges="--966#0 --970#4 --970#3 --970#2 --1037#1 --238#0" />
+    </vehicle>
+    <vehicle id="event_0084" type="research_car" depart="560.000" departLane="best" departSpeed="0">
+        <route edges="-857#0 -857#1 -857#2 -313#0 -313#1 -313#2 -313#3 -66#1 --18 --243 --239 -242 -215" />
+    </vehicle>
+    <vehicle id="event_0085" type="research_car" depart="566.667" departLane="best" departSpeed="0">
+        <route edges="-308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --970#1 --970#0" />
+    </vehicle>
+    <vehicle id="event_0086" type="research_car" depart="573.333" departLane="best" departSpeed="0">
+        <route edges="--857#1 --857#0 --966#6 --966#5 --966#4 --966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 --1068" />
+    </vehicle>
+    <vehicle id="event_0087" type="research_car" depart="580.000" departLane="best" departSpeed="0">
+        <route edges="-308#2 -308#3 -308#5 -308#6 -928#1 --439#1 --439#0 --159#1 --159#0 --891#2 --891#1 --891#0 --970#4 --970#3 --970#2 --970#1 --970#0 -950#0" />
+    </vehicle>
+    <vehicle id="event_0088" type="research_car" depart="586.667" departLane="best" departSpeed="0">
+        <route edges="--966#3 --966#2 --966#1 --966#0 --970#4 --970#3 --970#2 --1037#1 -238#1 -7#1 --103#0 --1070 --1071#0 --869 -85 --1068" />
+    </vehicle>
+    <vehicle id="event_0089" type="research_car" depart="593.333" departLane="best" departSpeed="0">
+        <route edges="-159#1 -159#2 -159#3 -159#4 -904#1 -904#2 -904#3 -904#4 --942#1 --942#0 --128#2 --128#1 --128#0 -39 -120#0 --796#1 --827#0" />
+    </vehicle>
+</routes>

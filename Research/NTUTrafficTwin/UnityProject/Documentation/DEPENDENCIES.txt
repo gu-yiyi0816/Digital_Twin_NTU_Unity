@@ -1,0 +1,72 @@
+NTU Traffic Twin 独立 Unity 研究工程
+
+当前版本 0.2.0（2026-11-05）
+构建完成于17:01:45，106515840字节，0错误、0警告。最新运行组件为 Client / World / Sensors / Capture / Perception / Workbench / Acceptance / VisionAcceptance。
+当前车辆示意几何为4.5×1.8×1.5m，与研究情景4.5m车长相符；模型向SUMO前保险杠参考点后方延伸，车底贴合道路参考面。尺寸不是实车测量，校园配准仍待校准。
+图像识别依赖 F:\Unity\Research\NTUTrafficTwin\.venv-perception 的 Python、NumPy 2.2.6 和 OpenCV 4.12.0。127.0.0.1:8766 perception.py 独立分析 RGB，SUMO 服务仍为8765。打开控制中心自动启动当前镜头分析，不读取SUMO车辆身份或实例掩膜进行推理。
+27项算法测试、174项实际图像集成检查、57项原研究功能回归通过；81帧独立评估的1630项核验通过。精度范围、极小目标排除和统计定义见 docs\图像识别与车流统计说明.md。验证结果位于 reports\vision-release.json。
+带图形设备的 -batchmode -vision-smoke 执行图像序列验收；-research-smoke 执行原研究工作台回归。输出各自存于 reports\vision_player_* 和 reports\player_*。
+运行时仍依赖本机SUMO、主Python和此F盘工作区，整个Build目录需保留在一起；EXE不是脱离工作区即可运行的便携程序。
+
+以下为0.1创建与构建历史记录；其中六组件、2.5倍车体、未接图像检测和旧构建体积仅描述历史版本，当前行为以上述0.2说明及最新源码为准。
+
+工程性质
+长期独立工程，非主工程临时克隆。主工程工作副本 F:\Unity\Projects\MyNTU_Unity_project 持续开发，本独立工程只同步经主代理确认冻结的研究组件。不包含主工程 Library、旧 SUMO 自动启动组件、旧 UI、Cinemachine、DOTween、TMP 或主编辑器验收工具。
+创建时约60.91MiB，首次Unity导入会生成自己的Library缓存，不应复制主工程Library。
+
+版本与包
+Unity 2022.3.62f2c1 (92e6e6be66dc)，本机编辑器：
+D:\Unity_Project\2022.3.62f2-x86_64\Editor\Unity.exe
+唯一非引擎内建包是 com.unity.ugui 1.0.0。
+额外列出的 com.unity.modules.* 均为该Unity编辑器自带模块：animation/audio/imageconversion/imgui/jsonserialize/physics/physics2d/ui/unitywebrequest；用于UGUI、中文字体、物体选择、JSON、本机HTTP与截图编码，没有新增第三方插件。
+
+资产与来源
+1. 已核验NTU 3D Model Draft_0.obj，38,939,137字节，GUID 50d890c0b60c3ed48afece712e564779。
+   来源：主工程 Assets/Models/NTU 3D Campus Models。保持OBJ、meta、MTL及MTL直接引用的15张纹理；不复制模型目录下其它角色、基站或嵌套工程。
+   主工程历史上另有资产复用该GUID；独立工程只保留这个正确OBJ，已检查复制的meta无重复GUID。
+2. NotoSansCJKsc-Regular.otf，16,437,364字节，以及原FONT_LICENSE.txt（SIL OFL1.1）和meta。
+3. 六个运行时文件来源于主工程 Assets/Scripts/TrafficResearch：
+   TrafficTwinClient.cs / TrafficTwinWorld.cs / TrafficTwinSensors.cs / TrafficTwinCapture.cs / TrafficTwinWorkbench.cs / TrafficTwinAcceptance.cs。
+   创建时按主代理冻结版本复制；它们无NTUIFont、主Dashboard或旧SUMO类依赖。以后修改独立工程时不应自动覆盖，若同步须主动比较来源版本。
+4. Assets/StreamingAssets/TrafficResearch/sensors.json：6 处历史虚拟站位及其 SUMO 坐标/参考参数；不是现实摄像头站位或真实视频。
+   Assets/Resources/TrafficResearch/InstanceId.shader：实例标注专用替换着色器，Resources 保证随 Player 打包。
+5. ResearchProjectBuild.cs 为独立工程新建的构建入口。
+每个复制文件的来源路径、大小、来源SHA256与当前SHA256见 source-manifest.json。
+
+设置
+仅复制ProjectVersion、Player/Graphics/Quality/Input/Tag/Time/Dynamics/Editor设置。清除继承的云项目关联、组织ID与DOTWEEN/后处理脚本符号，改为独立产品名称。
+构建入口明确设Win64/Mono、1600×900窗口、允许后台运行、允许HTTP；运行时客户端地址固定127.0.0.1，仅用于本机研究服务。
+Unlit/Color、Sprites/Default、UI/Default通过GraphicsSettings的alwaysIncludedShaders保存，避免Shader.Find在Player被剥离。
+
+场景与构建
+ResearchProjectBuild.Prepare：导入必要资产，创建 Assets/Scenes/NTU_3D_SUMO.unity，模型root名称NTU 3D Model Draft_0、位置(0,-1,0)、单位比例、无旋转，加入Directional Light。
+场景不序列化旧组件；TrafficTwinBootstrap在该命名场景加载后安装研究客户端/地图/虚拟路侧感知/图像采集/UI。
+ResearchProjectBuild.BuildWindows：先调用Prepare，然后构建到工程旁的 Build/NTU_TrafficResearch.exe，保存build-summary.json。
+模型与SUMO坐标仍采用运行时代码中的参考展示变换，不应宣称已测绘配准。
+
+后台构建命令（PowerShell，2026-11-05已真实执行成功）
+& 'D:\Unity_Project\2022.3.62f2-x86_64\Editor\Unity.exe' -batchmode -nographics -quit -projectPath 'F:\Unity\Research\NTUTrafficTwin\UnityProject' -buildTarget Win64 -executeMethod ResearchProjectBuild.BuildWindows -logFile 'F:\Unity\Research\NTUTrafficTwin\reports\independent-unity-build.log'
+只准备场景时将executeMethod改为ResearchProjectBuild.Prepare。
+可选参数 -research-build-output 指定完整exe路径；默认输出在独立研究工作区内。
+
+后台真实联调
+Player参数 -batchmode -research-smoke 会启动六runtime中的验收流程并在完成后退出。
+需要离屏截图时不要加 -nographics；图形设备为Null时验收跳过截图，不能把它当成已完成视觉验收。
+Player的报表与截图存研究工作区 reports/player_*，SUMO实验结果存runs/。
+
+外部运行依赖
+本机Python3.12、SUMO1.22及独立研究目录的bridge.py/scenarios必须存在。Unity工程不重复打包Python、SUMO或路网数据。
+Assets/StreamingAssets/TrafficResearch/research-config.json 指定工作区、Python路径与127.0.0.1端口8765；迁移机器需修改该配置，不能直接宣称exe完全便携。
+
+准备阶段验证
+六runtime在不引用主Assembly-CSharp的情况下联合静态编译；最终构建结果见下方最新证据。
+新EditorBuild脚本独立C#编译通过。
+资产GUID无重复，未生成/复制Library，未在准备阶段启动Unity或构建。
+实际独立工程导入、shader保留及Windows64 Mono构建已成功：Unity退出码0，0错误、1条无图形模式无法预烘焙环境光探针的提示。输出约101.36MiB，证据为Build/build-summary.json和reports/independent-unity-build.log。Player真实联调和视觉验收由主代理另行执行，此次构建代理未启动exe。
+虚拟路侧感知与图像采集
+TrafficTwinSensors 只在激活时以 15Hz 显式渲染 960×540 虚拟相机，支持临时左右/俯仰调节及复位。逻辑 360° 范围查询和单幅 90° 水平视场分开；范围/视锥统计来自 SUMO 真值，不是 AI 检测结果。
+TrafficTwinCapture 在实验暂停/停止、快照新鲜且相机就绪时同步冻结渲染车辆并输出 RGB、24位实例ID PNG及 JSON 标注，包含可见掩膜边界框、SUMO ID、快照版本及相机内外参。遮挡来自渲染深度；透明面按不透明处理，车辆展示放大2.5倍，不能宣称实拍或已测绘校准。数据存放工作区 datasets/。
+最新增量构建：2026-11-05 16:09:11 成功，Unity 退出码0，0错误、1条 -nographics 环境光探针提示，106,347,532字节。6组件源码、站位配置与实例shader已与主工作副本冻结版本同步；联合静态编译0错误0警告。证据：Build/build-summary.json、reports/independent-sensor-build.log、reports/independent-sensor-build-process.json。构建代理未启动player；RGB/实例掩膜真实输出验收由主代理与数据代理继续执行。
+
+最终源码冻结构建（2026-11-05 16:16:04）
+只同步最后的 Workbench 控制中心背景可读性收尾与 Acceptance 正样本居中/冻结帧重复采样校验；6组件联合静态编译0错误0警告。Unity Windows64 Mono增量构建成功，退出码0、0错误、1条无图形探针提示，106,349,152字节。日志 reports/independent-final-build.log，进程记录 independent-final-build-process.json。最新构建证据与Assembly-CSharp SHA256见source-manifest.json；构建代理未启动player。

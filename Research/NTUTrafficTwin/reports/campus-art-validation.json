@@ -1,0 +1,136 @@
+{
+  "state": "PASS",
+  "startedAt": "2026-11-06T10:16:37.433463+08:00",
+  "candidate": "F:\\Unity\\Research\\NTUTrafficTwin\\Showcase\\RendererValidation\\candidate_20261106_100646",
+  "evidenceDirectory": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_101637",
+  "production": "F:\\Unity\\Research\\NTUTrafficTwin\\Build",
+  "checks": {
+    "build": {
+      "pid": 39044,
+      "log": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_100646\\candidate-build.log",
+      "startedAt": "2026-11-06T10:06:46.881660+08:00",
+      "exitCode": 0,
+      "elapsedSeconds": 67.1
+    },
+    "vision-player": {
+      "pid": 40580,
+      "log": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_101637\\vision-player.log",
+      "startedAt": "2026-11-06T10:16:38.524504+08:00",
+      "exitCode": 0,
+      "elapsedSeconds": 108.1,
+      "report": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\vision_player_20261106_101646\\validation.json",
+      "checks": 174,
+      "errors": []
+    },
+    "campusArt": {
+      "trees": 420,
+      "facadeMeshes": 5,
+      "lakeMeshes": 1
+    },
+    "imageAudit": {
+      "exitCode": 0,
+      "report": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_101637\\vision-evaluation.json",
+      "manifest": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\vision_player_20261106_101646\\sequence.json",
+      "status": "PASS",
+      "checks": 1630,
+      "errors": 0,
+      "metrics": {
+        "frames": 81,
+        "sessions": 1,
+        "truePositives": 181,
+        "falsePositives": 6,
+        "falseNegatives": 3,
+        "ignoredSmallGroundTruth": 1,
+        "precision": 0.9679144385026738,
+        "recall": 0.9836956521739131,
+        "f1": 0.9757412398921834,
+        "meanMatchedIoU": 0.9014143540027049,
+        "consecutiveIdentityComparisons": 168,
+        "identitySwitches": 5,
+        "countComparison": [
+          {
+            "sessionId": "d6245e031c794ca88300c1847f4b7ef4",
+            "visibleInstanceCrossedUp": 4,
+            "visibleInstanceCrossedDown": 3,
+            "visibleInstanceCrossedTotal": 7,
+            "imageTrackerCrossedTotal": 7,
+            "absoluteCountError": 0
+          }
+        ],
+        "processing": {
+          "samples": 81,
+          "meanMs": 40.986258942403914,
+          "maxMs": 69.76300048828125,
+          "p95Ms": 59.15599822998047,
+          "scope": "Service-side image decoding, detection and tracking wall time; excludes Unity rendering, transfer, log writing and end-to-end delay"
+        }
+      }
+    },
+    "research-player": {
+      "pid": 48420,
+      "log": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_101637\\research-player.log",
+      "startedAt": "2026-11-06T10:19:06.592575+08:00",
+      "exitCode": 0,
+      "elapsedSeconds": 50.3,
+      "report": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\player_20261106_101908\\validation.json",
+      "checks": 59,
+      "errors": []
+    }
+  },
+  "originalBuild": {
+    "summary": {
+      "result": "Succeeded",
+      "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+      "finishedAt": "2026-11-06T09:25:05.6668225+08:00",
+      "totalBytes": 106536744,
+      "warnings": 0,
+      "errors": 0,
+      "verifiedStagingOutput": "F:\\Unity\\Research\\NTUTrafficTwin\\Showcase\\RendererValidation\\candidate_20261106_092309\\NTU_TrafficResearch.exe",
+      "validatedAfterRoadAlignment": true
+    },
+    "executableSha256": "9063619dc9f1f9d99f672ec51f00b29e346430ae6fd5f45443b3f37e34aa128b",
+    "assemblySha256": "3fc52289151a4c60048b484db0d3cd9776d627e8741ecf72c366bbcf12bcbda5"
+  },
+  "sourceWorldSha256": "18b1ea3d9675450705edc3fb99acfe86c89a12aa73dd9ebd4299e675c7ba1d7b",
+  "reusedCandidateEvidence": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_100646\\campus-art-withheld.json",
+  "perceptionSourceSha256": "37c9150a5312b74d7e9a126337657354d294c96c083a8ff96a6ad4d479eaa73d",
+  "candidateBuild": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Showcase\\RendererValidation\\candidate_20261106_100646\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-06T10:07:52.8272041+08:00",
+    "totalBytes": 111877504,
+    "warnings": 0,
+    "errors": 0
+  },
+  "updatedAt": "2026-11-06T10:20:10.399529+08:00",
+  "deployment": {
+    "status": "published",
+    "productionExecutable": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "candidateFilesVerified": 115,
+    "changedFiles": [
+      "build-summary.json",
+      "NTU_TrafficResearch_Data/sharedassets0.assets.resS",
+      "NTU_TrafficResearch_Data/sharedassets0.assets",
+      "NTU_TrafficResearch_Data/resources.assets",
+      "NTU_TrafficResearch_Data/globalgamemanagers.assets",
+      "NTU_TrafficResearch_Data/globalgamemanagers",
+      "NTU_TrafficResearch_Data/boot.config",
+      "NTU_TrafficResearch_Data/Managed/UnityEngine.pdb",
+      "NTU_TrafficResearch_Data/Managed/Assembly-CSharp.dll",
+      "NTU_TrafficResearch_Data/Managed/UnityEngine.dll",
+      "NTU_TrafficResearch_Data/Managed/Assembly-CSharp.pdb",
+      "NTU_TrafficResearch_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "NTU_TrafficResearch_Data/Managed/UnityEngine.PhysicsModule.pdb",
+      "NTU_TrafficResearch_Data/Managed/UnityEngine.CoreModule.pdb",
+      "NTU_TrafficResearch_Data/Managed/UnityEngine.CoreModule.dll",
+      "NTU_TrafficResearch_Data/Managed/mscorlib.dll"
+    ],
+    "preexistingExtraFilesPreserved": [],
+    "previousBuildDeltaBackup": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\showcase_renderer_20261106_101637\\previous-build-delta",
+    "previousExecutableSha256": "9063619dc9f1f9d99f672ec51f00b29e346430ae6fd5f45443b3f37e34aa128b",
+    "previousAssemblySha256": "3fc52289151a4c60048b484db0d3cd9776d627e8741ecf72c366bbcf12bcbda5",
+    "executableSha256": "9063619dc9f1f9d99f672ec51f00b29e346430ae6fd5f45443b3f37e34aa128b",
+    "assemblySha256": "bab4c4000dc647655e1d9ea2e16307d93c44a20044c2ce93c18e8bc176534bf4",
+    "note": "All candidate files were byte-verified; only build-summary.json then received the published location and verified staging path. Unchanged production files were not rewritten."
+  }
+}

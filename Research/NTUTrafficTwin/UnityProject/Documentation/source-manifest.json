@@ -1,0 +1,842 @@
+{
+  "sourceProject": "F:\\Unity\\Projects\\MyNTU_Unity_project",
+  "unityVersion": "2022.3.62f2c1",
+  "copiedFiles": [
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\NTU 3D Model Draft_0.obj",
+      "destination": "Assets\\Models\\Campus\\NTU 3D Model Draft_0.obj",
+      "bytes": 38939137,
+      "sourceSha256": "f3e9e11d6355fa8a833c1b7baa75bb4d1dcfa0a4a010cd6b5750e45ce4503e29",
+      "currentSha256": "f3e9e11d6355fa8a833c1b7baa75bb4d1dcfa0a4a010cd6b5750e45ce4503e29"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\NTU 3D Model Draft_0.obj.meta",
+      "destination": "Assets\\Models\\Campus\\NTU 3D Model Draft_0.obj.meta",
+      "bytes": 2909,
+      "sourceSha256": "85fb3c1497006c1f0f9770613a743f0fd078ce1a453579559931a83c3ca68809",
+      "currentSha256": "a8059f9a944302465a5e15b7fa970c8aa9acd1630d3c5171baedfa0d39848d53"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\NTU_3D_Model_Draft.mtl",
+      "destination": "Assets\\Models\\Campus\\NTU_3D_Model_Draft.mtl",
+      "bytes": 2776,
+      "sourceSha256": "ae43c8b54b64f79b2b492e6199379adef95f2441cb0777ad3238dc92e4233485",
+      "currentSha256": "ae43c8b54b64f79b2b492e6199379adef95f2441cb0777ad3238dc92e4233485"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\NTU_3D_Model_Draft.mtl.meta",
+      "destination": "Assets\\Models\\Campus\\NTU_3D_Model_Draft.mtl.meta",
+      "bytes": 155,
+      "sourceSha256": "ce9b217e8ba41fb3f3a27435f3ef37cae25832d920f66d560819d405d18cfe8d",
+      "currentSha256": "ce9b217e8ba41fb3f3a27435f3ef37cae25832d920f66d560819d405d18cfe8d"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Bus_Stop_2_0.png",
+      "destination": "Assets\\Models\\Campus\\Bus_Stop_2_0.png",
+      "bytes": 829543,
+      "sourceSha256": "501468cdbaed8c5522a51795e61210edb70c16f737f479106948617ea70123ed",
+      "currentSha256": "501468cdbaed8c5522a51795e61210edb70c16f737f479106948617ea70123ed"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Bus_Stop_2_0.png.meta",
+      "destination": "Assets\\Models\\Campus\\Bus_Stop_2_0.png.meta",
+      "bytes": 2863,
+      "sourceSha256": "453ce5a0d113d0a7e5978707daf33422bed380860e70266cc30d722d8726b808",
+      "currentSha256": "453ce5a0d113d0a7e5978707daf33422bed380860e70266cc30d722d8726b808"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Concrete Clean Light.jpg",
+      "destination": "Assets\\Models\\Campus\\Concrete Clean Light.jpg",
+      "bytes": 153247,
+      "sourceSha256": "4532cc5d447035e49207b66b6c25e6c24a10094a079070d1f56011197aebf13a",
+      "currentSha256": "4532cc5d447035e49207b66b6c25e6c24a10094a079070d1f56011197aebf13a"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Concrete Clean Light.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\Concrete Clean Light.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "f811f2925183f74dc5dad5bc07508aac1a5ce0712591e51dda231db02d8249c0",
+      "currentSha256": "f811f2925183f74dc5dad5bc07508aac1a5ce0712591e51dda231db02d8249c0"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Fire_Hydrant_0.jpg",
+      "destination": "Assets\\Models\\Campus\\Fire_Hydrant_0.jpg",
+      "bytes": 637463,
+      "sourceSha256": "87ebf8a46d3926c41b3495c63b521888ae148bbfa19f23c7b6dcfc4ae31fa315",
+      "currentSha256": "87ebf8a46d3926c41b3495c63b521888ae148bbfa19f23c7b6dcfc4ae31fa315"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Fire_Hydrant_0.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\Fire_Hydrant_0.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "b9ecde748d02f97a5445a542c1f4b6f1f73a51438484db49bb37c0e8dd970814",
+      "currentSha256": "b9ecde748d02f97a5445a542c1f4b6f1f73a51438484db49bb37c0e8dd970814"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\ParallelParkMidPervious.jpg",
+      "destination": "Assets\\Models\\Campus\\ParallelParkMidPervious.jpg",
+      "bytes": 111945,
+      "sourceSha256": "10f06d9f76b5b7ab7525d27da173cf1fa464094dd492f05dead25fd14af6d84c",
+      "currentSha256": "10f06d9f76b5b7ab7525d27da173cf1fa464094dd492f05dead25fd14af6d84c"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\ParallelParkMidPervious.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\ParallelParkMidPervious.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "33d00dd4216d1a6b956c433f0cc3f77830c37b1ff086afe54526111648b7c50c",
+      "currentSha256": "33d00dd4216d1a6b956c433f0cc3f77830c37b1ff086afe54526111648b7c50c"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Park_Bench_2_0.jpg",
+      "destination": "Assets\\Models\\Campus\\Park_Bench_2_0.jpg",
+      "bytes": 226008,
+      "sourceSha256": "2aedce4412341accb6fe4ca995db2ec640a3027e64f2539c3c45e3a9595fa081",
+      "currentSha256": "2aedce4412341accb6fe4ca995db2ec640a3027e64f2539c3c45e3a9595fa081"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Park_Bench_2_0.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\Park_Bench_2_0.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "3f52d3aa9f946ff7a88a86d188173a083d321eb824de749dda89218a206d63d5",
+      "currentSha256": "3f52d3aa9f946ff7a88a86d188173a083d321eb824de749dda89218a206d63d5"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\SeaWater.jpg",
+      "destination": "Assets\\Models\\Campus\\SeaWater.jpg",
+      "bytes": 2052904,
+      "sourceSha256": "4e1450dff67e38949857ff0abd3847c4d6dda11c74824b6f0578a60b20565044",
+      "currentSha256": "4e1450dff67e38949857ff0abd3847c4d6dda11c74824b6f0578a60b20565044"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\SeaWater.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\SeaWater.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "e03b2e847cddbee275c603fa7fab74ef5285c8c2a391df932478113cac60a3e7",
+      "currentSha256": "e03b2e847cddbee275c603fa7fab74ef5285c8c2a391df932478113cac60a3e7"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Trash_Bin_2_0.jpg",
+      "destination": "Assets\\Models\\Campus\\Trash_Bin_2_0.jpg",
+      "bytes": 157270,
+      "sourceSha256": "09507bdad0899a81ccf1c9be8f3c91954e1d6dbc01711aa64678685766b8da07",
+      "currentSha256": "09507bdad0899a81ccf1c9be8f3c91954e1d6dbc01711aa64678685766b8da07"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\Trash_Bin_2_0.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\Trash_Bin_2_0.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "c004b083aafd79fb1e239151505ab07939429459e984214e5bbd48b791661747",
+      "currentSha256": "c004b083aafd79fb1e239151505ab07939429459e984214e5bbd48b791661747"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\asphalt_14x14m.jpg",
+      "destination": "Assets\\Models\\Campus\\asphalt_14x14m.jpg",
+      "bytes": 228144,
+      "sourceSha256": "fdc97ab0a270ee5f5be8c1267a430afe60f12f2410d0f549b173589e1eb178e1",
+      "currentSha256": "fdc97ab0a270ee5f5be8c1267a430afe60f12f2410d0f549b173589e1eb178e1"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\asphalt_14x14m.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\asphalt_14x14m.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "ca874d3ee94a1ff8311612407e4a24223a09cfe41527a660bd9615133e4a7b59",
+      "currentSha256": "ca874d3ee94a1ff8311612407e4a24223a09cfe41527a660bd9615133e4a7b59"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\asphalt_painted_terracotta_7x7m.jpg",
+      "destination": "Assets\\Models\\Campus\\asphalt_painted_terracotta_7x7m.jpg",
+      "bytes": 203598,
+      "sourceSha256": "4bd98b29785250741d23f83f446f721e5471685209f59cbc1a481e6ffb8b6c55",
+      "currentSha256": "4bd98b29785250741d23f83f446f721e5471685209f59cbc1a481e6ffb8b6c55"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\asphalt_painted_terracotta_7x7m.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\asphalt_painted_terracotta_7x7m.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "a2d78616966a4318ac1927de0ae1b1644c51026d3088b5fa0b4581f4db98e462",
+      "currentSha256": "a2d78616966a4318ac1927de0ae1b1644c51026d3088b5fa0b4581f4db98e462"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\centerline_double_yellow_14m.jpg",
+      "destination": "Assets\\Models\\Campus\\centerline_double_yellow_14m.jpg",
+      "bytes": 43592,
+      "sourceSha256": "20a0bcdf49e001f3f5cfe211477004e024f4de71e3d05ff08bab793d8c9e755b",
+      "currentSha256": "20a0bcdf49e001f3f5cfe211477004e024f4de71e3d05ff08bab793d8c9e755b"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\centerline_double_yellow_14m.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\centerline_double_yellow_14m.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "2dadbfe20bf98f7cfb221843e49b664439ea9fedbed8f2cf03f55a7157fff4f7",
+      "currentSha256": "2dadbfe20bf98f7cfb221843e49b664439ea9fedbed8f2cf03f55a7157fff4f7"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\curbs_2m.jpg",
+      "destination": "Assets\\Models\\Campus\\curbs_2m.jpg",
+      "bytes": 1520,
+      "sourceSha256": "004b9e0d17c347ee06dcfce9cc3f3f05d68faeff07dd41dcd7abcf66d434066f",
+      "currentSha256": "004b9e0d17c347ee06dcfce9cc3f3f05d68faeff07dd41dcd7abcf66d434066f"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\curbs_2m.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\curbs_2m.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "0dc762f950079465e4508618ff19f83449f8ef96b3b58573be374ac86cce0a62",
+      "currentSha256": "0dc762f950079465e4508618ff19f83449f8ef96b3b58573be374ac86cce0a62"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\curbs_2m_1.jpg",
+      "destination": "Assets\\Models\\Campus\\curbs_2m_1.jpg",
+      "bytes": 5538,
+      "sourceSha256": "3e3b0b45e34dd92433e86539506b276dffa20bca95bc075ff24609722bda00eb",
+      "currentSha256": "3e3b0b45e34dd92433e86539506b276dffa20bca95bc075ff24609722bda00eb"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\curbs_2m_1.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\curbs_2m_1.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "72bf453631395280f8f949a4252155978a198af07b1d1507e6b4f3fb5a29d8eb",
+      "currentSha256": "72bf453631395280f8f949a4252155978a198af07b1d1507e6b4f3fb5a29d8eb"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\hedge2.jpg",
+      "destination": "Assets\\Models\\Campus\\hedge2.jpg",
+      "bytes": 3408662,
+      "sourceSha256": "086301f83ef0321f9eb499f8614e52616725229a446a05bfe64a5a42d1ebacf2",
+      "currentSha256": "086301f83ef0321f9eb499f8614e52616725229a446a05bfe64a5a42d1ebacf2"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\hedge2.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\hedge2.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "287eb691d0ebbb56614ec0ebb4fe16f8ca855cf7b4bcd8bf05ce29a68475f9f4",
+      "currentSha256": "287eb691d0ebbb56614ec0ebb4fe16f8ca855cf7b4bcd8bf05ce29a68475f9f4"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\lanes_4_stripes_white_14x14m.jpg",
+      "destination": "Assets\\Models\\Campus\\lanes_4_stripes_white_14x14m.jpg",
+      "bytes": 249401,
+      "sourceSha256": "c0640d85afc2c429df4ee95f7bd1d433f0d0bbbbf99ee42dd70a1b0ec6fc263e",
+      "currentSha256": "c0640d85afc2c429df4ee95f7bd1d433f0d0bbbbf99ee42dd70a1b0ec6fc263e"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\lanes_4_stripes_white_14x14m.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\lanes_4_stripes_white_14x14m.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "d0eea994ab16a73df5f94305373932f8e44adca49ad817a2ba09438f0a7351f3",
+      "currentSha256": "d0eea994ab16a73df5f94305373932f8e44adca49ad817a2ba09438f0a7351f3"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\pavement_01_2x2m.jpg",
+      "destination": "Assets\\Models\\Campus\\pavement_01_2x2m.jpg",
+      "bytes": 8302,
+      "sourceSha256": "9682ce0b27ce7e83249995e580abdafa34ec45f7df39d2d255be213bc8536164",
+      "currentSha256": "9682ce0b27ce7e83249995e580abdafa34ec45f7df39d2d255be213bc8536164"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Models\\NTU 3D Campus Models\\pavement_01_2x2m.jpg.meta",
+      "destination": "Assets\\Models\\Campus\\pavement_01_2x2m.jpg.meta",
+      "bytes": 2863,
+      "sourceSha256": "50a725cc2b92352c65328b69edcf5916b3a5cdaf296bb3385fcaad2a3a00d7ba",
+      "currentSha256": "50a725cc2b92352c65328b69edcf5916b3a5cdaf296bb3385fcaad2a3a00d7ba"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Resources\\SmartCampus\\NotoSansCJKsc-Regular.otf",
+      "destination": "Assets\\Resources\\SmartCampus\\NotoSansCJKsc-Regular.otf",
+      "bytes": 16437364,
+      "sourceSha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "currentSha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Resources\\SmartCampus\\NotoSansCJKsc-Regular.otf.meta",
+      "destination": "Assets\\Resources\\SmartCampus\\NotoSansCJKsc-Regular.otf.meta",
+      "bytes": 481,
+      "sourceSha256": "f79c5c9bf4cfb813ac100e894549236e1dc4159549276a3e492a0d6018f980a2",
+      "currentSha256": "f79c5c9bf4cfb813ac100e894549236e1dc4159549276a3e492a0d6018f980a2"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Resources\\SmartCampus\\FONT_LICENSE.txt",
+      "destination": "Assets\\Resources\\SmartCampus\\FONT_LICENSE.txt",
+      "bytes": 4301,
+      "sourceSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "currentSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Resources\\SmartCampus\\FONT_LICENSE.txt.meta",
+      "destination": "Assets\\Resources\\SmartCampus\\FONT_LICENSE.txt.meta",
+      "bytes": 158,
+      "sourceSha256": "614f5c5e4ef128586e3c8838b3bc7b5dcc96060f8d6c4b20e72fa3d170ebf5e4",
+      "currentSha256": "614f5c5e4ef128586e3c8838b3bc7b5dcc96060f8d6c4b20e72fa3d170ebf5e4"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinClient.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinClient.cs",
+      "bytes": 12656,
+      "sourceSha256": "90e36efadfab5b0fbf2547eeee1eff86efdf17d511155e0357cf5182e2a0b02a",
+      "currentSha256": "90e36efadfab5b0fbf2547eeee1eff86efdf17d511155e0357cf5182e2a0b02a"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinWorld.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinWorld.cs",
+      "bytes": 15884,
+      "sourceSha256": "543eca310e1e07edda23bd2b7645e12ee9e01eca553b49e58f7ee5e27ca3a8be",
+      "currentSha256": "18b1ea3d9675450705edc3fb99acfe86c89a12aa73dd9ebd4299e675c7ba1d7b"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\ProjectVersion.txt",
+      "destination": "ProjectSettings\\ProjectVersion.txt",
+      "bytes": 89,
+      "sourceSha256": "a0b539d00856d5efb273114cd789a37783233784464dbea6d23f2c4b0fd59d36",
+      "currentSha256": "a0b539d00856d5efb273114cd789a37783233784464dbea6d23f2c4b0fd59d36"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\ProjectSettings.asset",
+      "destination": "ProjectSettings\\ProjectSettings.asset",
+      "bytes": 21640,
+      "sourceSha256": "ea75c24efe30f906c0ea7a16dabe1664f4f1df2dca473d12da586ecb82ab3a7e",
+      "currentSha256": "a9da38f9d9e151e3a469025280ccd0f716974ebea236d995481f6f921f40c16c"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\GraphicsSettings.asset",
+      "destination": "ProjectSettings\\GraphicsSettings.asset",
+      "bytes": 2392,
+      "sourceSha256": "442894020eebc9cfeddc7b95f3e637fdcf033513a507e0fbe231a8e0e4f7d60b",
+      "currentSha256": "b72b96406f46d800eb3874eeae01cf5a10912c81a09ef8b83b9353f2c372f2fc"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\QualitySettings.asset",
+      "destination": "ProjectSettings\\QualitySettings.asset",
+      "bytes": 9075,
+      "sourceSha256": "a3ca8808f262670070b0f15411e87ab40d25a7bafda8a36d6f313b577d04b80f",
+      "currentSha256": "267882454d8ac206ccd977573149ff5a44dc31ac26723fd01dcb15c7f3a96fb3"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\InputManager.asset",
+      "destination": "ProjectSettings\\InputManager.asset",
+      "bytes": 5793,
+      "sourceSha256": "1fb1c30f8a1615cf9a4220be6d18a33eccd3a09cc4cd0a3c7cd0a38a7c083134",
+      "currentSha256": "1fb1c30f8a1615cf9a4220be6d18a33eccd3a09cc4cd0a3c7cd0a38a7c083134"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\TagManager.asset",
+      "destination": "ProjectSettings\\TagManager.asset",
+      "bytes": 384,
+      "sourceSha256": "2f4a98c70b6c0a8e66d5703f6d9ce774b82bb08b91fd0a91f10c66f7c7c2d515",
+      "currentSha256": "2f4a98c70b6c0a8e66d5703f6d9ce774b82bb08b91fd0a91f10c66f7c7c2d515"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\TimeManager.asset",
+      "destination": "ProjectSettings\\TimeManager.asset",
+      "bytes": 202,
+      "sourceSha256": "1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd",
+      "currentSha256": "1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\DynamicsManager.asset",
+      "destination": "ProjectSettings\\DynamicsManager.asset",
+      "bytes": 1190,
+      "sourceSha256": "80ba5565beefddabba07863f19983c62409753fb36bff400fe36cf9a7db94690",
+      "currentSha256": "80ba5565beefddabba07863f19983c62409753fb36bff400fe36cf9a7db94690"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\ProjectSettings\\EditorSettings.asset",
+      "destination": "ProjectSettings\\EditorSettings.asset",
+      "bytes": 969,
+      "sourceSha256": "400d69c0e03fbd789b0fae6f6b04c3266953df48b57e91aca4d93e8e9b0e29c2",
+      "currentSha256": "400d69c0e03fbd789b0fae6f6b04c3266953df48b57e91aca4d93e8e9b0e29c2"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinClient.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinClient.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "39ab4fa49ccba36a666347d509a39921fe879bc34ec9a823d118029fad6d1ea8",
+      "currentSha256": "39ab4fa49ccba36a666347d509a39921fe879bc34ec9a823d118029fad6d1ea8"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinWorld.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinWorld.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "85aed8d5d3604ef22cd4f536924b15541c4ecf67cfc8053ca5d6a0864a886c07",
+      "currentSha256": "85aed8d5d3604ef22cd4f536924b15541c4ecf67cfc8053ca5d6a0864a886c07"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinSensors.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinSensors.cs",
+      "bytes": 17287,
+      "sourceSha256": "925185397c6ae686fbb4f5aba0baca06e1ee6a77ee589e46b49bf78f808616fe",
+      "currentSha256": "46557e1f798c8a56d51461a32b87fa6a612a62e9f00dd79218ef073d27b16b4a"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinCapture.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinCapture.cs",
+      "bytes": 19848,
+      "sourceSha256": "549c15c3d446e7d7d4397ec61a9d753ae92d55d1bfef7385160951b7bd997956",
+      "currentSha256": "2c57bcff17f8bcfdbec3a23091ceedfc0bd2609d4a6c8c28699d76237a8653d6"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\StreamingAssets\\TrafficResearch\\research-config.json",
+      "destination": "Assets\\StreamingAssets\\TrafficResearch\\research-config.json",
+      "bytes": 164,
+      "sourceSha256": "6bf3a4822f3a6fa7c07fedd2c152836729dc371965fca04b670588d96f04d8a6",
+      "currentSha256": "6bf3a4822f3a6fa7c07fedd2c152836729dc371965fca04b670588d96f04d8a6"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\StreamingAssets\\TrafficResearch\\research-config.json.meta",
+      "destination": "Assets\\StreamingAssets\\TrafficResearch\\research-config.json.meta",
+      "bytes": 155,
+      "sourceSha256": "72a1adef13a528cb14122a6eb8e953eca1c0d80db0a2cf8117d47bf155f50f62",
+      "currentSha256": "72a1adef13a528cb14122a6eb8e953eca1c0d80db0a2cf8117d47bf155f50f62"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\StreamingAssets\\TrafficResearch\\sensors.json",
+      "destination": "Assets\\StreamingAssets\\TrafficResearch\\sensors.json",
+      "bytes": 2044,
+      "sourceSha256": "c252a6c946260252be5201ffc188b99c990fb166a45bef1f45e725f3b9f43f5e",
+      "currentSha256": "c252a6c946260252be5201ffc188b99c990fb166a45bef1f45e725f3b9f43f5e"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Resources\\TrafficResearch\\InstanceId.shader",
+      "destination": "Assets\\Resources\\TrafficResearch\\InstanceId.shader",
+      "bytes": 977,
+      "sourceSha256": "49f7c7dd653dee5a72793d43db297c3904f9f3f96fcddaa3431792cf3afc74b7",
+      "currentSha256": "49f7c7dd653dee5a72793d43db297c3904f9f3f96fcddaa3431792cf3afc74b7"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinWorkbench.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinWorkbench.cs",
+      "bytes": 36339,
+      "sourceSha256": "23a6265f9ada60d62c46a43bd979648c41196151f01a63d1fd8f6279d7c63a2e",
+      "currentSha256": "0184175e8023526b1819fbbd0cd9304bd57b3fcf40fd2ff032c0580c7232ac03"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinWorkbench.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinWorkbench.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "cfcf5cf5449ef5628edb327e17940c8498e3ebc0225a2592906105d394319a3b",
+      "currentSha256": "cfcf5cf5449ef5628edb327e17940c8498e3ebc0225a2592906105d394319a3b"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinAcceptance.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinAcceptance.cs",
+      "bytes": 13945,
+      "sourceSha256": "92c438274c380205ab2fd02874cf747f713d47124c7fca08eefea9ae8ba89ec5",
+      "currentSha256": "f0f7d774d75c723ecb3e7b97fce378b44a2218062a62e42f12c5440fb62abb44"
+    },
+    {
+      "source": "F:\\Unity\\Projects\\MyNTU_Unity_project\\Assets\\Scripts\\TrafficResearch\\TrafficTwinAcceptance.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinAcceptance.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "e6a8d25dcb1cfe285b3a44ab470eb3ef330ded9dc985a6fb94d24a2add54429e",
+      "currentSha256": "e6a8d25dcb1cfe285b3a44ab470eb3ef330ded9dc985a6fb94d24a2add54429e"
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinCapture.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinCapture.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "24053b4ffc8a8415232379aaff8ce031bdb6bc7411a3f75dd03f2a6fa0fabc1f",
+      "currentSha256": "24053b4ffc8a8415232379aaff8ce031bdb6bc7411a3f75dd03f2a6fa0fabc1f",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinPerception.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinPerception.cs",
+      "bytes": 17516,
+      "sourceSha256": "960511944b69f496945715b21d3e919310a0057e84bfb782067581f6e4558a9d",
+      "currentSha256": "960511944b69f496945715b21d3e919310a0057e84bfb782067581f6e4558a9d",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinPerception.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinPerception.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "071fb521b07b61b0dc01f27a19290f2bd56c8cff732abc3376185a5112d8151e",
+      "currentSha256": "071fb521b07b61b0dc01f27a19290f2bd56c8cff732abc3376185a5112d8151e",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinSensors.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinSensors.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "95c0ed63697d1128898ef828851f8bdf0cd58ee56a47c84c9f92022420c493c8",
+      "currentSha256": "95c0ed63697d1128898ef828851f8bdf0cd58ee56a47c84c9f92022420c493c8",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinShowcaseCapture.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinShowcaseCapture.cs",
+      "bytes": 17776,
+      "sourceSha256": "c5c3952df34ddd9891190757c65b08371c54f8e304a0eee6cfc46d69201300f1",
+      "currentSha256": "c5c3952df34ddd9891190757c65b08371c54f8e304a0eee6cfc46d69201300f1",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinShowcaseCapture.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinShowcaseCapture.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "443903800e64ec63c0541d5bda901565d22cfe9bc42f30b61ce209e4686d1250",
+      "currentSha256": "443903800e64ec63c0541d5bda901565d22cfe9bc42f30b61ce209e4686d1250",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinVisionAcceptance.cs",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinVisionAcceptance.cs",
+      "bytes": 12569,
+      "sourceSha256": "4ac8b77d30e73604cd12a7ec56b99c266f41e9eb97e1db067f77b0650e81fa19",
+      "currentSha256": "4ac8b77d30e73604cd12a7ec56b99c266f41e9eb97e1db067f77b0650e81fa19",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    },
+    {
+      "source": "F:\\Unity\\Research\\NTUTrafficTwin\\UnityProject\\Assets\\Scripts\\TrafficResearch\\TrafficTwinVisionAcceptance.cs.meta",
+      "destination": "Assets\\Scripts\\TrafficResearch\\TrafficTwinVisionAcceptance.cs.meta",
+      "bytes": 243,
+      "sourceSha256": "d081ca9c549e65a6d2f6dd9cd8d41025ffff9f15774fb07ed746716fe1ea9144",
+      "currentSha256": "d081ca9c549e65a6d2f6dd9cd8d41025ffff9f15774fb07ed746716fe1ea9144",
+      "origin": "Authored in research project; synchronized to campus working copy."
+    }
+  ],
+  "projectSettingsChanges": "New company/product/project name, no inherited cloud association or third-party scripting defines. Remaining player configuration is set by ResearchProjectBuild.Prepare.",
+  "buildEvidence": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-06T10:32:15.4236412+08:00",
+    "totalBytes": 111884412,
+    "warnings": 0,
+    "errors": 0,
+    "verifiedStagingOutput": "F:\\Unity\\Research\\NTUTrafficTwin\\Showcase\\RendererValidation\\candidate_20261106_103123\\NTU_TrafficResearch.exe",
+    "validatedAfterRoadAlignment": true,
+    "validatedAfterCampusArt": true,
+    "validatedAlgorithmResultsView": true,
+    "managedAssemblySha256": "19714ec706318b44be7a7427f5e58eb1154db889d4e823c230f33cf2d39feccb"
+  },
+  "lastSourceSync": "2026-11-06T09:35:56.900958+08:00",
+  "runtimeComponents": [
+    "TrafficCampusAppearance",
+    "TrafficCampusArchitecture",
+    "TrafficCampusMap",
+    "TrafficCampusSportsGrounds",
+    "TrafficTwinAcceptance",
+    "TrafficTwinCapture",
+    "TrafficTwinClient",
+    "TrafficTwinPerception",
+    "TrafficTwinSedan",
+    "TrafficTwinSensors",
+    "TrafficTwinShowcaseCapture",
+    "TrafficTwinVisionAcceptance",
+    "TrafficTwinWorkbench",
+    "TrafficTwinWorld"
+  ],
+  "sensorConfiguration": "Assets/StreamingAssets/TrafficResearch/sensors.json: six legacy virtual research sites, not real CCTV.",
+  "instanceShader": "Assets/Resources/TrafficResearch/InstanceId.shader: RGB24 integer ID replacement shader.",
+  "sourceScope": "The main F:/Unity/Projects work copy is actively developed. F:/Project original backup was not modified. This independent project copies explicitly frozen research components only.",
+  "previousBuildEvidence": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-05T16:09:11.6874644+08:00",
+    "totalBytes": 106347532,
+    "warnings": 1,
+    "errors": 0,
+    "unityExitCode": 0,
+    "log": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\independent-sensor-build.log",
+    "components": [
+      "TrafficTwinClient",
+      "TrafficTwinWorld",
+      "TrafficTwinSensors",
+      "TrafficTwinCapture",
+      "TrafficTwinWorkbench",
+      "TrafficTwinAcceptance"
+    ],
+    "note": "Successful incremental Windows64 Mono build including virtual roadside sensors, RGB/instance capture and six-component acceptance. Only warning is unavailable ambient/reflection probe baking in -nographics mode. This build process did not start the player.",
+    "managedAssemblySha256": "45c574ff2b9e1d7d2ff4a86ba793944c590698883f376aaf1bc9a2b14c9c392a"
+  },
+  "previousReleaseBuildEvidence": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-05T16:16:04.3471318+08:00",
+    "totalBytes": 106349152,
+    "warnings": 1,
+    "errors": 0,
+    "unityExitCode": 0,
+    "log": "F:\\Unity\\Research\\NTUTrafficTwin\\reports\\independent-final-build.log",
+    "components": [
+      "TrafficTwinClient",
+      "TrafficTwinWorld",
+      "TrafficTwinSensors",
+      "TrafficTwinCapture",
+      "TrafficTwinWorkbench",
+      "TrafficTwinAcceptance"
+    ],
+    "note": "Final frozen source build: control-centre dark backplates; centered positive sample; second frozen-state dataset capture verifies byte-identical instance mask. No player launched by this build process.",
+    "managedAssemblySha256": "6fc38c69fb09f512d696c69c30abbbe0e2094233cfc21efeadfeb2efc5e4f078"
+  },
+  "latestReleaseValidation": "../reports/vision-release.json",
+  "runtimeInventory": [
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusAppearance.cs",
+      "bytes": 16011,
+      "sha256": "d08dc4558e7aad1df417778363b5817e9723b70740a84245403acf4d62152492"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusAppearance.cs.meta",
+      "bytes": 254,
+      "sha256": "70106ab094b43d9d59d394b1548196190b11c1f55f6d1f6722977b24930eac05"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusArchitecture.cs",
+      "bytes": 8066,
+      "sha256": "62d318f53ff6a716d6e01e36b197fdf8cf685919eb87e8e4ba74eaf1a899cf2a"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusArchitecture.cs.meta",
+      "bytes": 254,
+      "sha256": "4def99ae55ef4644f3f53acb67e1b8ad0c735e2355e9d546de2d267f45b1503c"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusMap.cs",
+      "bytes": 785,
+      "sha256": "e1c1993941d73e5ed3b4fe1a8709979236cfd4ad66640b1f92cfd397a53933dd"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusMap.cs.meta",
+      "bytes": 254,
+      "sha256": "b6529b37e61ab6414a29d6f8ad11ada42cf3cac56cc0d2a3041756520f0ed025"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusSportsGrounds.cs",
+      "bytes": 4564,
+      "sha256": "d65b28062eee0538a10b26564243a79f414f84fc000f8eb5a6146023eb2ffed8"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficCampusSportsGrounds.cs.meta",
+      "bytes": 254,
+      "sha256": "ae1c77e56de63947172449286f89078c17332cec227afb58a9eb0f02487f82bb"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinAcceptance.cs",
+      "bytes": 13945,
+      "sha256": "f0f7d774d75c723ecb3e7b97fce378b44a2218062a62e42f12c5440fb62abb44"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinAcceptance.cs.meta",
+      "bytes": 243,
+      "sha256": "e6a8d25dcb1cfe285b3a44ab470eb3ef330ded9dc985a6fb94d24a2add54429e"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinCapture.cs",
+      "bytes": 19848,
+      "sha256": "2c57bcff17f8bcfdbec3a23091ceedfc0bd2609d4a6c8c28699d76237a8653d6"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinCapture.cs.meta",
+      "bytes": 243,
+      "sha256": "24053b4ffc8a8415232379aaff8ce031bdb6bc7411a3f75dd03f2a6fa0fabc1f"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinClient.cs",
+      "bytes": 12656,
+      "sha256": "90e36efadfab5b0fbf2547eeee1eff86efdf17d511155e0357cf5182e2a0b02a"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinClient.cs.meta",
+      "bytes": 243,
+      "sha256": "39ab4fa49ccba36a666347d509a39921fe879bc34ec9a823d118029fad6d1ea8"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinPerception.cs",
+      "bytes": 17516,
+      "sha256": "960511944b69f496945715b21d3e919310a0057e84bfb782067581f6e4558a9d"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinPerception.cs.meta",
+      "bytes": 243,
+      "sha256": "071fb521b07b61b0dc01f27a19290f2bd56c8cff732abc3376185a5112d8151e"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinSedan.cs",
+      "bytes": 5694,
+      "sha256": "97256e5edd45f6eb066e463d7870c98e2f5649817b97f53fe3328a38b911af7f"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinSedan.cs.meta",
+      "bytes": 243,
+      "sha256": "382f5c08fc970e7f4ddc0999e61af6a8f0e19090bfd5790390bda268c750b464"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinSensors.cs",
+      "bytes": 17287,
+      "sha256": "46557e1f798c8a56d51461a32b87fa6a612a62e9f00dd79218ef073d27b16b4a"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinSensors.cs.meta",
+      "bytes": 243,
+      "sha256": "95c0ed63697d1128898ef828851f8bdf0cd58ee56a47c84c9f92022420c493c8"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinShowcaseCapture.cs",
+      "bytes": 17776,
+      "sha256": "c5c3952df34ddd9891190757c65b08371c54f8e304a0eee6cfc46d69201300f1"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinShowcaseCapture.cs.meta",
+      "bytes": 243,
+      "sha256": "443903800e64ec63c0541d5bda901565d22cfe9bc42f30b61ce209e4686d1250"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinVisionAcceptance.cs",
+      "bytes": 12569,
+      "sha256": "4ac8b77d30e73604cd12a7ec56b99c266f41e9eb97e1db067f77b0650e81fa19"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinVisionAcceptance.cs.meta",
+      "bytes": 243,
+      "sha256": "d081ca9c549e65a6d2f6dd9cd8d41025ffff9f15774fb07ed746716fe1ea9144"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorkbench.cs",
+      "bytes": 36339,
+      "sha256": "0184175e8023526b1819fbbd0cd9304bd57b3fcf40fd2ff032c0580c7232ac03"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorkbench.cs.meta",
+      "bytes": 243,
+      "sha256": "cfcf5cf5449ef5628edb327e17940c8498e3ebc0225a2592906105d394319a3b"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorld.cs",
+      "bytes": 15884,
+      "sha256": "18b1ea3d9675450705edc3fb99acfe86c89a12aa73dd9ebd4299e675c7ba1d7b"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorld.cs.meta",
+      "bytes": 243,
+      "sha256": "85aed8d5d3604ef22cd4f536924b15541c4ecf67cfc8053ca5d6a0864a886c07"
+    }
+  ],
+  "rendererPreviousBuildEvidence": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-05T17:01:45.9932722+08:00",
+    "totalBytes": 106515840,
+    "warnings": 0,
+    "errors": 0,
+    "log": "reports/build-vision-0.2.log",
+    "managedAssemblySha256": "d97ff994129e1d6cf5814dbb63e040946f2e5d08e4d075fe63ab148aff11e6f4"
+  },
+  "latestRendererValidation": "../reports/showcase-renderer-validation.json",
+  "trafficResourceInventory": [
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/campus-architecture.json",
+      "bytes": 11149,
+      "sha256": "5d3c20d1917e5a2db5788fcbaaf3ef4547d02b7b3e5babbd44a0230060f9bb39"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/campus-architecture.json.meta",
+      "bytes": 165,
+      "sha256": "56bd40e8b847be86d2d5046dcebfd253b881ff013eff4ccb786bc4ceef9f153c"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/campus-sports.json",
+      "bytes": 1245,
+      "sha256": "789d9f7cca5972c71e9e17419598c55ff69edc40723d3c60e4ab7a1c9b022895"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/campus-sports.json.meta",
+      "bytes": 165,
+      "sha256": "d6f97dcae30069ea7c10347684a1a060d2e03e676cfdfd4d23b97a8aaee06013"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusBuilding.shader",
+      "bytes": 5481,
+      "sha256": "99b90f33d9e21b5dff962735b57e83aa41bdde777bf49e55f5fc113c9bea7f26"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusBuilding.shader.meta",
+      "bytes": 213,
+      "sha256": "36c704bd005d8432fae99642d464f99ff42d05e2d0a60cc99294822d00329082"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusReferenceArchitecture.shader",
+      "bytes": 1667,
+      "sha256": "31cd83a4846033b0bf35520db48220108d9c77d0083949d8470b24e93e8c7219"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusReferenceArchitecture.shader.meta",
+      "bytes": 213,
+      "sha256": "02852632b4c3a8b36389fa4fb9dc8de702ee23312515aca858d066994182d053"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusSportsSurface.shader",
+      "bytes": 2518,
+      "sha256": "e34b8b232ad94f186e20c68854ab166ca0c917777fe3fd6fcaaac7870616f730"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusSportsSurface.shader.meta",
+      "bytes": 213,
+      "sha256": "35104468c12dc965491e9dea5e234a2166a8aa20657cea18d80c228d60c86fac"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusVegetation.shader",
+      "bytes": 627,
+      "sha256": "fb3543ffe377e0ab719b41965dd44cb8da6e7050193cdf28fb963cddbb8e8c91"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusVegetation.shader.meta",
+      "bytes": 213,
+      "sha256": "a28c7ea417f2ef943f27b7295d354d2170b0e8a919eb1f322f3644e8bddcaea1"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusWater.shader",
+      "bytes": 1269,
+      "sha256": "317845bf75b1fbe20d49463a66852fec685ba647bebe70dcd7405f0bb7727d24"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus/CampusWater.shader.meta",
+      "bytes": 213,
+      "sha256": "5b569e5fd187dc487344427711792a2c6ec5a0ea06931f337738aff24c6f9a40"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/Campus.meta",
+      "bytes": 180,
+      "sha256": "d49c69e86775c7628948682084b9b7eee6d3a62d0b65c0e4839cfe37b6020e04"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/InstanceId.shader",
+      "bytes": 977,
+      "sha256": "49f7c7dd653dee5a72793d43db297c3904f9f3f96fcddaa3431792cf3afc74b7"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/InstanceId.shader.meta",
+      "bytes": 204,
+      "sha256": "202df5ee9c159e8769b7d5da978981518bdb8510965ffeed2c61d421fb19c9d7"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/SedanPaint.shader",
+      "bytes": 1082,
+      "sha256": "804df3b6659c3d4fd4eb4476b864f1ad22b133e2219fbc76397fe20089ceafe7"
+    },
+    {
+      "path": "Assets/Resources/TrafficResearch/SedanPaint.shader.meta",
+      "bytes": 204,
+      "sha256": "b8955a6a72164ed5e3cd54c8813c4b0eacb8a20b8c81dce04833b79d4cd1c5de"
+    }
+  ],
+  "previousCampusArtBuildEvidence": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-06T09:25:05.6668225+08:00",
+    "totalBytes": 106536744,
+    "warnings": 0,
+    "errors": 0,
+    "verifiedStagingOutput": "F:\\Unity\\Research\\NTUTrafficTwin\\Showcase\\RendererValidation\\candidate_20261106_092309\\NTU_TrafficResearch.exe",
+    "validatedAfterRoadAlignment": true,
+    "managedAssemblySha256": "3fc52289151a4c60048b484db0d3cd9776d627e8741ecf72c366bbcf12bcbda5"
+  },
+  "latestCampusArtValidation": "../reports/campus-art-validation.json",
+  "researchAppearance": {
+    "recordedAt": "2026-11-06T10:20:19.045317+08:00",
+    "scope": "Assets, model import settings, vehicle visuals and observation distance are specific to this independent traffic project.",
+    "campusReference": "Campus appearance adapted from the existing UI project's campus, using the saved UI-to-model transform.",
+    "vegetationCount": 420,
+    "perceptionSha256": "37c9150a5312b74d7e9a126337657354d294c96c083a8ff96a6ad4d479eaa73d"
+  },
+  "latestAlgorithmResultsUIValidation": "../reports/algorithm-results-ui-validation.json"
+}

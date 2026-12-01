@@ -1,0 +1,56 @@
+# Unity 自动生成
+**/Library/
+**/Temp/
+**/Logs/
+**/obj/
+**/UserSettings/
+**/MemoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+.vs/
+.vscode/
+
+# 构建产物
+Builds/
+Research/NTUTrafficTwin/Build/
+
+# 第三方素材（需自行从 Unity Asset Store / Package Manager 导入）
+Projects/MyNTU_Unity_project/Assets/Chart And Graph/
+Projects/MyNTU_Unity_project/Assets/Chart And Graph.meta
+Projects/MyNTU_Unity_project/Assets/Models/Pladin Models/
+Projects/MyNTU_Unity_project/Assets/Models/Pladin Models.meta
+Projects/MyNTU_Unity_project/Assets/Samples/
+Projects/MyNTU_Unity_project/Assets/Samples.meta
+Projects/MyNTU_Unity_project/Assets/TextMesh Pro/Examples & Extras/
+Projects/MyNTU_Unity_project/Assets/TextMesh Pro/Examples & Extras.meta
+
+# Python 环境与缓存
+__pycache__/
+*.pyc
+.venv*/
+Environments/
+
+# 体积较大的原始实验数据
+Research/NTUTrafficTwin/datasets/
+Research/NTUTrafficTwin/runs/
+Research/NTUTrafficTwin/logs/
+Research/NTUTrafficTwin/reports/player_*/
+Research/NTUTrafficTwin/reports/showcase_renderer_*/
+Research/NTUTrafficTwin/reports/vision_player_*/
+
+# 发布包（二进制）
+Releases/**/*.zip
+
+# 单独发布的开源仓库副本
+Showcase/NTUCampusUI/GitHub/
+Research/NTUTrafficTwin/GitHub/
+
+# 临时工具
+Research/NTUTrafficTwin/_ops/
+
+# 推送脚本本身
+推送到GitHub.bat
+git_push.log

@@ -1,0 +1,38 @@
+{
+  "fields": [
+    {
+      "id": "stadium_west",
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "note": "Official-plan footprint and orientation; running lanes and football markings are reference presentation, not certified track dimensions or a measured 400-metre course.",
+      "centre": {
+        "x": 993.9145240929107,
+        "y": 9.833693301673215,
+        "z": -169.1718789332098
+      },
+      "axis": {
+        "x": -0.20016950770054812,
+        "y": 0,
+        "z": 0.9797612812246258
+      },
+      "width": 111.538,
+      "length": 186.45569452100494
+    },
+    {
+      "id": "stadium_east",
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "note": "Official-plan footprint and orientation; running lanes and football markings are reference presentation, not certified track dimensions or a measured 400-metre course.",
+      "centre": {
+        "x": -594.3713921727409,
+        "y": 8.573100840984548,
+        "z": -125.74510269341832
+      },
+      "axis": {
+        "x": -0.19986989831695695,
+        "y": 0,
+        "z": 0.9798224450107118
+      },
+      "width": 104.342,
+      "length": 175.14568441841578
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "version": "0.2.0",
+  "createdUtc": "2026-11-05T09:10:35.227226+00:00",
+  "build": {
+    "result": "Succeeded",
+    "output": "F:\\Unity\\Research\\NTUTrafficTwin\\Build\\NTU_TrafficResearch.exe",
+    "finishedAt": "2026-11-05T17:01:45.9932722+08:00",
+    "totalBytes": 106515840,
+    "warnings": 0,
+    "errors": 0
+  },
+  "executable": "Build/NTU_TrafficResearch.exe",
+  "managedAssemblySha256": "d97ff994129e1d6cf5814dbb63e040946f2e5d08e4d075fe63ab148aff11e6f4",
+  "algorithmTests": {
+    "command": ".venv-perception/Scripts/python.exe -m unittest test_perception -q",
+    "passed": 27,
+    "errors": 0
+  },
+  "visionRuntime": {
+    "report": "reports\\vision_player_20261105_170255\\validation.json",
+    "result": "PASS",
+    "checks": 174,
+    "errors": 0
+  },
+  "researchRegression": {
+    "report": "reports\\player_20261105_170710\\validation.json",
+    "result": "PASS",
+    "checks": 57,
+    "errors": 0
+  },
+  "independentEvaluation": {
+    "report": "reports/vision-validation.json",
+    "status": "PASS",
+    "checks": 1630,
+    "errors": 0,
+    "metrics": {
+      "frames": 81,
+      "sessions": 1,
+      "truePositives": 93,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "ignoredSmallGroundTruth": 75,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "meanMatchedIoU": 0.9012553121354292,
+      "consecutiveIdentityComparisons": 83,
+      "identitySwitches": 0,
+      "countComparison": [
+        {
+          "sessionId": "302d8b2df52c44b889c78f76f2f31eb3",
+          "visibleInstanceCrossedUp": 4,
+          "visibleInstanceCrossedDown": 3,
+          "visibleInstanceCrossedTotal": 7,
+          "imageTrackerCrossedTotal": 7,
+          "absoluteCountError": 0
+        }
+      ],
+      "processing": {
+        "samples": 81,
+        "meanMs": 13.441716052867749,
+        "maxMs": 20.14299964904785,
+        "p95Ms": 16.533000946044922,
+        "scope": "Service-side image decoding, detection and tracking wall time; excludes Unity rendering, transfer, log writing and end-to-end delay"
+      }
+    }
+  },
+  "sourceSync": {
+    "destination": "F:\\Unity\\Projects\\MyNTU_Unity_project",
+    "matchedRuntimeFiles": 16
+  },
+  "geometry": {
+    "vehicleLengthMeters": 4.5,
+    "widthMeters": 1.8,
+    "heightMeters": 1.5,
+    "roadHeight": 5,
+    "referenceHeight": 5.45,
+    "anchor": "SUMO front bumper; geometry extends rearward",
+    "measuredRealVehicle": false
+  },
+  "capabilities": [
+    "Selected virtual camera RGB detection",
+    "Local multi-object track IDs and trails",
+    "First line crossing once per track, up/down image direction",
+    "Observed-window counts and image occupancy",
+    "Automatic CSV/JSONL logs and exact-image overlays",
+    "Camera, pose, run and counting-line isolation"
+  ],
+  "limitations": [
+    "Classical RGB reference/roof-feature baseline for simplified controlled vehicles; no learned real-video semantics",
+    "81 frames from one camera; 75 tiny target observations excluded from precision/recall",
+    "IDs local to each camera/pose/run; no cross-camera reidentification or six simultaneous inference streams",
+    "Counts are image-line crossings, not calibrated world road flow",
+    "No real university CCTV/API connection or network-delay simulation",
+    "Campus/network transform remains an uncalibrated legacy reference"
+  ],
+  "preview": "reports/vision_player_20261105_170255/control_centre_58.png",
+  "originalBackupSceneSha256": "955b20ff03f8933df3adc8e46fa30e6f654b5468b73e3e6374cd3546638e58f8",
+  "files": [
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinAcceptance.cs",
+      "bytes": 12554,
+      "sha256": "1c5298840976dfceb5d707ca9d12397937e90847f299f494626748445bd13d5e"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinAcceptance.cs.meta",
+      "bytes": 243,
+      "sha256": "e6a8d25dcb1cfe285b3a44ab470eb3ef330ded9dc985a6fb94d24a2add54429e"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinCapture.cs",
+      "bytes": 19722,
+      "sha256": "9954722eb77778af6c1160cfee0bb561cec499833e90f4ab5ae437e8a3fa1d8a"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinCapture.cs.meta",
+      "bytes": 243,
+      "sha256": "24053b4ffc8a8415232379aaff8ce031bdb6bc7411a3f75dd03f2a6fa0fabc1f"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinClient.cs",
+      "bytes": 12656,
+      "sha256": "90e36efadfab5b0fbf2547eeee1eff86efdf17d511155e0357cf5182e2a0b02a"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinClient.cs.meta",
+      "bytes": 243,
+      "sha256": "39ab4fa49ccba36a666347d509a39921fe879bc34ec9a823d118029fad6d1ea8"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinPerception.cs",
+      "bytes": 17516,
+      "sha256": "960511944b69f496945715b21d3e919310a0057e84bfb782067581f6e4558a9d"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinPerception.cs.meta",
+      "bytes": 243,
+      "sha256": "071fb521b07b61b0dc01f27a19290f2bd56c8cff732abc3376185a5112d8151e"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinSensors.cs",
+      "bytes": 16889,
+      "sha256": "0541ee4288a784c41472477e454b5384172cdbd75fce466f5a0141e4e966ec03"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinSensors.cs.meta",
+      "bytes": 243,
+      "sha256": "95c0ed63697d1128898ef828851f8bdf0cd58ee56a47c84c9f92022420c493c8"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinVisionAcceptance.cs",
+      "bytes": 12569,
+      "sha256": "4ac8b77d30e73604cd12a7ec56b99c266f41e9eb97e1db067f77b0650e81fa19"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinVisionAcceptance.cs.meta",
+      "bytes": 243,
+      "sha256": "d081ca9c549e65a6d2f6dd9cd8d41025ffff9f15774fb07ed746716fe1ea9144"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorkbench.cs",
+      "bytes": 28591,
+      "sha256": "ff600aa4436dad9a4b15acbca0fb52d8ee60c9ba7a9faa2f0b276b5a84059bcc"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorkbench.cs.meta",
+      "bytes": 243,
+      "sha256": "cfcf5cf5449ef5628edb327e17940c8498e3ebc0225a2592906105d394319a3b"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorld.cs",
+      "bytes": 15147,
+      "sha256": "a26bbdaa022dbcd7bcd34b0837078ca11e890c65c9e678f4c6dc1d55fbd4e4e0"
+    },
+    {
+      "path": "Assets/Scripts/TrafficResearch/TrafficTwinWorld.cs.meta",
+      "bytes": 243,
+      "sha256": "85aed8d5d3604ef22cd4f536924b15541c4ecf67cfc8053ca5d6a0864a886c07"
+    },
+    {
+      "path": "perception.py",
+      "bytes": 31283,
+      "sha256": "c984e1ae1eba02ed0a8d0db8ad0e8ee2de6cc29128fa797992fd7dd8877ea71b"
+    },
+    {
+      "path": "test_perception.py",
+      "bytes": 13639,
+      "sha256": "5e0ca4fb19487d1a8ad0e7d110a98ad2ee8e6ce20c78afbd1dbf1a9c13d57a00"
+    },
+    {
+      "path": "requirements-perception.txt",
+      "bytes": 128,
+      "sha256": "cedbdbefb6a112ce8d20cc77a75e308caf3eb5dff590bcc0a9a82d15123441f9"
+    },
+    {
+      "path": "tools/validate_vision.py",
+      "bytes": 21466,
+      "sha256": "142eb8c0986e10eebb3b975fa47223e58e01b85bfd116837f43b6d648ae42e15"
+    },
+    {
+      "path": "tools/replay_vision.py",
+      "bytes": 2715,
+      "sha256": "0390cd789427d5f56f10a4324c429733759e68c3366e9dedb5bbb06da6fc7c23"
+    }
+  ]
+}

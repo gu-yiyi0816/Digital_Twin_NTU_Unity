@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-11-05",
+  "scope": "南通大学啬园校区师生及访客出行信息服务",
+  "sources": [
+    {
+      "id": "traffic_rules_2025",
+      "title": "南通大学校园交通管理规定（修订）",
+      "documentNumber": "通大保〔2025〕4号",
+      "pageUrl": "https://bwc.ntu.edu.cn/2026/0424/c4991a289804/page.htm",
+      "documentUrl": "https://bwc.ntu.edu.cn/_upload/article/files/b0/f5/729708d94fa0a06f28c20731c430/8b9d8caf-2082-47b3-a945-3bb9e3a1803a.pdf",
+      "publishedDate": "2025-12-31",
+      "issuedDate": "2025-12-31",
+      "localFile": "Docs/ResearchAssets/NTU_TrafficRules_2025_4.pdf",
+      "notes": "附件正文名称含交通安全；2009年旧规已废止；URL日期不等于发布日期。"
+    },
+    {
+      "id": "motor_violations_2026",
+      "title": "南通大学校园机动车违规管理办法（试行）",
+      "documentNumber": "通大保〔2026〕1号",
+      "pageUrl": "https://bwc.ntu.edu.cn/2026/0424/c4991a289795/page.htm",
+      "documentUrl": "https://bwc.ntu.edu.cn/_upload/article/files/f6/86/9fbecbd94200967fa6c2fe2281d3/29b8e374-dae8-4802-9787-1f40e2fd607c.pdf",
+      "publishedDate": "2026-02-24",
+      "issuedDate": "2026-02-18",
+      "localFile": "Docs/ResearchAssets/NTU_MotorViolations_2026_1.pdf",
+      "notes": "与旧规则不一致时采用本办法；不要将警示阈值当作限速。"
+    },
+    {
+      "id": "vehicle_entry_2021",
+      "title": "南通大学机动车辆进出校园管理办法（修订稿）",
+      "documentNumber": "通大保〔2021〕2号",
+      "pageUrl": "https://bwc.ntu.edu.cn/2026/0424/c4991a289803/page.htm",
+      "documentUrl": "https://bwc.ntu.edu.cn/_upload/article/files/32/ec/95c492a7432186d87419aad7687f/b6869340-e885-4a15-a42e-5eab6ede4b53.pdf",
+      "publishedDate": "2021-12-28",
+      "issuedDate": "2021-12-27",
+      "localFile": "Docs/ResearchAssets/NTU_VehicleEntry_2021_2.pdf",
+      "notes": "采用授权申请流程；历史费率不作为2026现行价格，旧违规处置以2026规则更新。"
+    },
+    {
+      "id": "security_contacts",
+      "title": "南通大学保卫处联系方式",
+      "pageUrl": "https://bwc.ntu.edu.cn/lxfs/list.htm",
+      "publishedDate": null,
+      "notes": "核验日2026-11-05：车辆授权85012114、啬园综合楼401；啬园24小时报警85012153/15996555110。"
+    },
+    {
+      "id": "portal_guide_2026",
+      "title": "2026级新生迎新系统使用指南",
+      "pageUrl": "https://welcome.ntu.edu.cn/2019/0613/c502a43395/page.htm",
+      "publishedDate": "2026-07-03",
+      "notes": "正文确认智慧通大融合门户e.ntu.edu.cn。网页路径2019不是当前内容发布日期。"
+    },
+    {
+      "id": "welcome_2026",
+      "title": "南通大学2026新生报到全指南",
+      "pageUrl": "https://welcome.ntu.edu.cn/2026/0905/c501a298183/page.htm",
+      "publishedDate": "2026-09-05",
+      "notes": "迎新期间路线与校门方向不可推广为常态规则。"
+    },
+    {
+      "id": "safety_pledge",
+      "title": "校园交通安全承诺书",
+      "pageUrl": "https://bwc.ntu.edu.cn/2026/0408/c4973a288769/page.htm",
+      "publishedDate": "2026-04-08",
+      "notes": "官方表单下载页，不在Unity内收集或代提交。"
+    }
+  ],
+  "uiFacts": [
+    { "id": "speed", "title": "安全限速", "text": "校内道路最高25 km/h，校门与停车场最高5 km/h。", "sourceIds": ["traffic_rules_2025", "motor_violations_2026"], "article": "2025第十四条；2026第四条", "confidence": "official-current", "notImplied": "36/40 km/h处置阈值不是允许速度。" },
+    { "id": "no_assisted_driving", "title": "关闭辅助驾驶", "text": "进入校园后不得使用辅助驾驶功能。", "sourceIds": ["motor_violations_2026"], "article": "第四条", "confidence": "official-current", "notImplied": "本模块没有驾驶控制或自动驾驶能力。" },
+    { "id": "yield", "title": "礼让行人", "text": "路口、斑马线有人通行时停车让行。", "sourceIds": ["motor_violations_2026"], "article": "第六条", "confidence": "official-current", "notImplied": "没有实时行人检测。" },
+    { "id": "marked_parking", "title": "规范停放", "text": "依标线停放，不占用消防通道、路口及人行横道。", "sourceIds": ["motor_violations_2026"], "article": "第五条", "confidence": "official-current", "notImplied": "示意停车区不表示许可、容量或空余车位。" },
+    { "id": "temporary_stay", "title": "临时停车时长", "text": "临时车不可过夜，每日停放最长16小时。", "sourceIds": ["motor_violations_2026"], "article": "第五条", "confidence": "official-current", "notImplied": "不推导收费金额、停车券资格或是否获准入校。" },
+    { "id": "gate_order", "title": "有序过闸", "text": "单车依次过闸，不跟车抢杆，配合校方查验。", "sourceIds": ["traffic_rules_2025", "vehicle_entry_2021"], "article": "2025第六条；2021第九、十一条", "confidence": "official-current", "notImplied": "本地清单和路线不产生通行资格。" },
+    { "id": "bike_gate", "title": "骑行入校", "text": "校门处下车推行，在规定区域停放非机动车。", "sourceIds": ["traffic_rules_2025"], "article": "第十九条", "confidence": "official-current", "notImplied": "不推定电动车准入资格。" },
+    { "id": "temporary_controls", "title": "查看临时安排", "text": "活动、开学和考试期间按当次安排及现场指挥通行。", "sourceIds": ["traffic_rules_2025"], "article": "第十一、十二条", "confidence": "official-current", "notImplied": "地图未接入实时管制。" },
+    { "id": "vehicle_authorization", "title": "官方授权办理", "text": "有人事工号者经智慧通大或今日校园的机动车辆授权申请；无工号者由所属单位代办。", "sourceIds": ["vehicle_entry_2021"], "article": "第七条", "confidence": "official-current-process", "notImplied": "最终由二级单位及保卫处审核，不保证申请人资格或结果。" },
+    { "id": "violation_process", "title": "违规办理入口", "text": "一般违规告知后72小时内在智慧通大办理解除申请并提交安全承诺书。", "sourceIds": ["motor_violations_2026"], "article": "第十三条", "confidence": "official-current", "notImplied": "不是自动解除，也不适用于全部严重违规情形；具体处理请读原文。" }
+  ],
+  "officialActions": [
+    { "id": "portal", "label": "打开智慧通大", "url": "https://e.ntu.edu.cn/", "sourceIds": ["portal_guide_2026", "vehicle_entry_2021"], "requiresExternalAuth": true, "purpose": "在官方门户自行查找机动车辆授权等服务；不是办理深链接。" },
+    { "id": "security_contact", "label": "车辆授权咨询", "url": "https://bwc.ntu.edu.cn/lxfs/list.htm", "sourceIds": ["security_contacts"], "requiresExternalAuth": false, "purpose": "查找保卫处综合管理科及紧急联系信息。" },
+    { "id": "traffic_rules", "label": "交通管理规定", "url": "https://bwc.ntu.edu.cn/2026/0424/c4991a289804/page.htm", "sourceIds": ["traffic_rules_2025"], "requiresExternalAuth": false, "purpose": "阅读2025修订版原文。" },
+    { "id": "motor_rules", "label": "机动车管理办法", "url": "https://bwc.ntu.edu.cn/2026/0424/c4991a289795/page.htm", "sourceIds": ["motor_violations_2026"], "requiresExternalAuth": false, "purpose": "阅读2026试行版原文。" },
+    { "id": "notices", "label": "保卫处通知", "url": "https://bwc.ntu.edu.cn/tzgg/list.htm", "sourceIds": ["security_contacts"], "requiresExternalAuth": false, "purpose": "人工查看官方通知，不表示项目自动同步全部管制事件。" },
+    { "id": "pledge", "label": "安全承诺书", "url": "https://bwc.ntu.edu.cn/2026/0408/c4973a288769/page.htm", "sourceIds": ["safety_pledge"], "requiresExternalAuth": false, "purpose": "转到官方表单下载页。" }
+  ],
+  "roles": [
+    { "id": "student", "title": "学生", "checklist": ["确认目的地和出行方式", "骑行过门下车推行", "驾车前向学院核实授权资格", "查看当日校方安排"], "factIds": ["bike_gate", "temporary_controls", "vehicle_authorization"], "officialActionIds": ["portal", "traffic_rules"] },
+    { "id": "staff", "title": "教职工", "checklist": ["在官方平台确认车辆授权", "入校关闭辅助驾驶", "校门及停车场慢行", "按线停放并礼让行人"], "factIds": ["vehicle_authorization", "no_assisted_driving", "speed", "marked_parking", "yield"], "officialActionIds": ["portal", "security_contact", "motor_rules"] },
+    { "id": "visitor", "title": "访客", "checklist": ["联系接待单位核对当前入校条件", "确认活动通知及可用校门", "驾车需获校方许可", "临时车辆遵守停放限制"], "factIds": ["gate_order", "temporary_controls", "temporary_stay"], "officialActionIds": ["security_contact", "notices", "traffic_rules"], "notes": "未核到可通用的最新访客预约深链接；不承诺开放时段、名额或放行。" }
+  ],
+  "dataBoundary": {
+    "officialManagementProcessVerified": true,
+    "trafficDataInterfaceExistence": "unverified",
+    "trafficDataInterfaceAvailability": "unverified",
+    "trafficDataAccessAuthorized": false,
+    "securitySystemsAccessed": false,
+    "futureIntegration": "仅在相关方明确授权、确认数据提供方案后评估可行性；软件契约不证明存在校方API。",
+    "vehicleAccessStatus": "not_connected",
+    "visitorApproval": "not_connected",
+    "parkingAvailability": "not_connected",
+    "liveTraffic": "not_connected",
+    "shuttleGps": "not_connected",
+    "signalControllers": "not_connected",
+    "v2xRsuObu": "not_connected",
+    "personalInformationCollected": false,
+    "permitsIssued": false,
+    "parkingReservations": false,
+    "drivingControl": false,
+    "map": "概念路网与校园模型，不是实测道路导航；无GPS或室内定位。",
+    "demo": "演示车辆、拥堵或停车数必须持续标为演示，不等同校方实况。",
+    "sumo": "SUMO数字孪生为独立科研平台，不充当师生服务实时数据源。"
+  },
+  "designReferences": [
+    { "title": "Stanford Parking at Stanford Campus", "url": "https://transportation.stanford.edu/parking-stanford/where-park/parking-stanford-campus", "pattern": "按身份与目的筛选，地点卡说明条件，强调现场标志。" },
+    { "title": "MIT Tech Shuttle", "url": "https://web.mit.edu/facilities/transportation/shuttles/tech_shuttle.html", "pattern": "实时地图和静态时刻表分开，线路变化有明显通知。" },
+    { "title": "浙江大学E校园电子地图", "url": "https://itc.zju.edu.cn/Exydzdt/list.htm", "pattern": "2D/3D中的生活与出行专题；真实车辆位置能力需要实际数据接入。" }
+  ],
+  "rejectedOrHistorical": [
+    { "item": "2009校园交通规定", "reason": "2025修订规则明确废止。" },
+    { "item": "2016车辆进出办法", "reason": "2021修订稿明确废止。" },
+    { "item": "2021停车费金额", "reason": "未核到完整的2026最新原始价目公示，不能直接当现行报价。" },
+    { "item": "2024校外访客开放转载", "reason": "未核实当前通用原始预约页和有效性，不用于开放时间或名额承诺。" },
+    { "item": "2026迎新北二门只出不进", "sourceId": "welcome_2026", "reason": "属于迎新指南语境，不作为常态路网方向。" }
+  ]
+}

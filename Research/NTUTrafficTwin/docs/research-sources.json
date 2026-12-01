@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-11-05",
+  "scope": "啬园校园及已有周边SUMO路网的离线交通科研原型；保留场景包扩展至南通市的能力",
+  "evidenceBoundary": {
+    "fieldCalibrationPerformed": false,
+    "livePhysicalSynchronization": false,
+    "nantongCitywideCoverage": false,
+    "officialTrafficInterfaceExistence": "unverified",
+    "officialTrafficInterfaceAvailability": "unverified",
+    "securitySystemsAccessed": false,
+    "ntuTeamTechnologyInherited": false,
+    "futureIntegration": "只有相关方明确授权、确认数据提供方案后评估可行性；不访问安保系统。"
+  },
+  "sources": [
+    {
+      "id": "ntu_team_2025",
+      "title": "深化数字孪生技术运用，推动智慧交通高效演进",
+      "url": "https://www.ntu.edu.cn/2025/0703/c8039a269179/page.htm",
+      "publisher": "南通大学",
+      "publishedDate": "2025-07-04",
+      "type": "official_news",
+      "supports": "场景驱动验证与可扩展研究平台的方向参考。",
+      "doesNotSupport": "本项目继承团队成果、拥有车路同步/API能力或获得数据授权；URL日期不等于正文日期。"
+    },
+    {
+      "id": "sumo_tripinfo",
+      "title": "SUMO TripInfo",
+      "url": "https://sumo.dlr.de/docs/Simulation/Output/TripInfo.html",
+      "publisher": "Eclipse SUMO / DLR",
+      "type": "official_documentation",
+      "supports": "逐车duration、waitingTime、timeLoss、departDelay和未完成输出。",
+      "caveat": "默认只输出已到达车辆；开启未完成输出后仍需按状态分组计算。"
+    },
+    {
+      "id": "sumo_summary",
+      "title": "SUMO Summary",
+      "url": "https://sumo.dlr.de/docs/Simulation/Output/Summary.html",
+      "publisher": "Eclipse SUMO / DLR",
+      "type": "official_documentation",
+      "supports": "loaded、inserted、running、waiting、ended、arrived、discarded的不同计数口径。",
+      "caveat": "ended不等于正常完成，meanWaitingTime是等待插入。"
+    },
+    {
+      "id": "sumo_statistics",
+      "title": "SUMO Statistic Output",
+      "url": "https://sumo.dlr.de/docs/Simulation/Output/StatisticOutput.html",
+      "publisher": "Eclipse SUMO / DLR",
+      "type": "official_documentation",
+      "supports": "最终车辆统计、碰撞、teleport及行程汇总。",
+      "caveat": "write-unfinished影响vehicleTripStatistics的入选车辆集合，需明确分母。"
+    },
+    {
+      "id": "sumo_randomness",
+      "title": "SUMO Randomness",
+      "url": "https://sumo.dlr.de/docs/Simulation/Randomness.html",
+      "publisher": "Eclipse SUMO / DLR",
+      "type": "official_documentation",
+      "supports": "显式seed、重复运行、模型中的随机来源。",
+      "caveat": "相同seed不能替代锁定所有输入；策略改变也可能改变随机数消耗顺序。"
+    },
+    {
+      "id": "sumo_teleport",
+      "title": "SUMO Why Vehicles are teleporting",
+      "url": "https://sumo.dlr.de/docs/Simulation/Why_Vehicles_are_teleporting.html",
+      "publisher": "Eclipse SUMO / DLR",
+      "type": "official_documentation",
+      "supports": "teleport原因、缓冲区及结果解释风险。",
+      "caveat": "teleport事件次数不是互斥车辆状态数，不能与完成/在途直接相加。"
+    },
+    {
+      "id": "fhwa_alternatives_2019",
+      "title": "Traffic Analysis Toolbox Volume III, 2019 Update, Chapter 6: Alternatives Analysis",
+      "url": "https://ops.fhwa.dot.gov/publications/fhwahop18036/chapter6.htm",
+      "publisher": "US Federal Highway Administration",
+      "publishedYear": 2019,
+      "type": "official_research_guideline",
+      "supports": "多seed评估、先行重复估计变异、按精度决定样本量、备选策略与敏感性比较。",
+      "caveat": "本项目10组起步为工程建议，不是该指南统一强制数量。"
+    },
+    {
+      "id": "sumo_tutorial_2025",
+      "title": "Traffic Modeling with SUMO: a Tutorial",
+      "authors": ["Davide Andrea Guastella", "Eladio Montero-Porras", "Alejandro Morales-Hernandez", "Gianluca Bontempi"],
+      "url": "https://arxiv.org/html/2304.05982v2",
+      "doi": "10.48550/arXiv.2304.05982",
+      "publishedDate": "2025-01-31",
+      "type": "research_preprint_tutorial",
+      "supports": "将路网、TAZ、需求生成、路径分配、仿真与输出分开；真实交通建模需要相应数据。",
+      "caveat": "教程不是啬园流量数据或本平台校准证据。"
+    }
+  ],
+  "proposedProtocol": {
+    "baselineInterventionPairedBySeed": true,
+    "smokeSeedCount": 3,
+    "suggestedFormalInitialSeedCount": 10,
+    "formalSeedCountNote": "按预先声明精度和实际变异增补，不保证10组足够。",
+    "interval": "95%双侧配对运行差值区间，n为seed重复数，不是车辆数。",
+    "fixedInputs": ["network", "demand", "vehicle_types", "time_step", "observation_window", "seed", "allowed_intervention_fields"],
+    "primaryFields": ["planned", "departed", "completed", "unfinished", "not_departed", "in_network", "abnormal_removed", "completion_rate", "throughput_veh_h", "mean_travel_time_s", "mean_waiting_time_s", "mean_time_loss_s", "mean_depart_delay_s"],
+    "emptyMean": null,
+    "throughputDenominator": "固定测量窗口秒数/3600，不能按清空提前停止时刻自行缩短。",
+    "resultClaims": "未现场校准前，仅为给定假设下的仿真结果；允许干预无效或变差。"
+  }
+}

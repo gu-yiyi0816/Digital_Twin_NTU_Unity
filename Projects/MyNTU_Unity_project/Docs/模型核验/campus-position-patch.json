@@ -1,0 +1,879 @@
+{
+  "calibration": {
+    "method": "Least-squares affine registration of seven matched footprint centres and three verified scene gate anchors; diagram approximation, not surveying",
+    "xCoefficients": [
+      -1.7955275202712229,
+      -0.08681115409993811,
+      1247.2476795808705
+    ],
+    "zCoefficients": [
+      -0.04102559623611485,
+      1.8519038353061124,
+      -818.7327107806423
+    ],
+    "anchors": [
+      {
+        "id": "canteen_1",
+        "pixel": [
+          283,
+          441
+        ],
+        "worldXZ": [
+          700.1927490234375,
+          -15.533890724182129
+        ],
+        "residual": 1.9854609903341156
+      },
+      {
+        "id": "canteen_2",
+        "pixel": [
+          583,
+          326
+        ],
+        "worldXZ": [
+          186.87095642089844,
+          -237.5169219970703
+        ],
+        "residual": 14.783943091143856
+      },
+      {
+        "id": "canteen_3",
+        "pixel": [
+          875,
+          260
+        ],
+        "worldXZ": [
+          -361.91656494140625,
+          -381.4068908691406
+        ],
+        "residual": 17.575041684167065
+      },
+      {
+        "id": "library",
+        "pixel": [
+          418,
+          384
+        ],
+        "worldXZ": [
+          445.3284912109375,
+          -129.50242614746094
+        ],
+        "residual": 18.668166522539938
+      },
+      {
+        "id": "gymnasium",
+        "pixel": [
+          1074,
+          379
+        ],
+        "worldXZ": [
+          -708.2449340820312,
+          -167.6447296142578
+        ],
+        "residual": 8.88193188255549
+      },
+      {
+        "id": "service_center",
+        "pixel": [
+          507,
+          321
+        ],
+        "worldXZ": [
+          306.9378662109375,
+          -233.7189483642578
+        ],
+        "residual": 11.547205659690071
+      },
+      {
+        "id": "fanzeng_gallery_42",
+        "pixel": [
+          865,
+          440
+        ],
+        "worldXZ": [
+          -337.113037109375,
+          -35.87568283081055
+        ],
+        "residual": 7.800090557048826
+      },
+      {
+        "id": "gate_south",
+        "pixel": [
+          531,
+          553
+        ],
+        "worldXZ": [
+          240.5,
+          195.40000915527344
+        ],
+        "residual": 12.955385916280312
+      },
+      {
+        "id": "gate_west",
+        "pixel": [
+          105,
+          513
+        ],
+        "worldXZ": [
+          1018.776611328125,
+          114.63272094726562
+        ],
+        "residual": 13.179904216442612
+      },
+      {
+        "id": "gate_northwest",
+        "pixel": [
+          405,
+          256
+        ],
+        "worldXZ": [
+          507.3766784667969,
+          -355.3673095703125
+        ],
+        "residual": 11.214651278755767
+      }
+    ]
+  },
+  "positions": [
+    {
+      "id": "canteen_1",
+      "position": {
+        "x": 700.193,
+        "y": 5.474,
+        "z": -15.534
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        75
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "canteen_2",
+      "position": {
+        "x": 186.871,
+        "y": 11.918,
+        "z": -237.517
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        44
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "canteen_3",
+      "position": {
+        "x": -361.917,
+        "y": 16.095,
+        "z": -381.407
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        16
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "library",
+      "position": {
+        "x": 445.328,
+        "y": 8.782,
+        "z": -129.502
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        58
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "gymnasium",
+      "position": {
+        "x": -708.245,
+        "y": 9.889,
+        "z": -167.645
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        10
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "service_center",
+      "position": {
+        "x": 306.938,
+        "y": 11.807,
+        "z": -233.719
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        52
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "medical_center_33",
+      "position": {
+        "x": 93.353,
+        "y": 13.149,
+        "z": -283.37
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        38,
+        40,
+        41
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "fanzeng_gallery_42",
+      "position": {
+        "x": -337.113,
+        "y": 6.064,
+        "z": -35.876
+      },
+      "positionVerified": true,
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        17
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。"
+    },
+    {
+      "id": "teaching_1",
+      "position": {
+        "x": 400.464,
+        "y": -1.477,
+        "z": 220.489
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        54
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "teaching_2",
+      "position": {
+        "x": 421.024,
+        "y": 0.123,
+        "z": 165.342
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        60
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "teaching_3",
+      "position": {
+        "x": 439.528,
+        "y": 1.564,
+        "z": 115.71
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        60
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "teaching_4",
+      "position": {
+        "x": 509.987,
+        "y": 1.786,
+        "z": 108.05
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        60
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "teaching_5",
+      "position": {
+        "x": 472.743,
+        "y": 3.21,
+        "z": 58.998
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        60
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "teaching_6",
+      "position": {
+        "x": 168.691,
+        "y": 3.035,
+        "z": 65.028
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "teaching_7",
+      "position": {
+        "x": 161.71,
+        "y": 4.278,
+        "z": 22.229
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "teaching_8",
+      "position": {
+        "x": 210.678,
+        "y": 6.775,
+        "z": -63.784
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        43,
+        46
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "teaching_9",
+      "position": {
+        "x": 135.325,
+        "y": 5.748,
+        "z": -28.428
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        43,
+        46
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "transport_10",
+      "position": {
+        "x": 814.924,
+        "y": -10.847,
+        "z": 543.266
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        85
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "electrical_11",
+      "position": {
+        "x": 583.439,
+        "y": -5.043,
+        "z": 343.319
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        67
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "mechanical_12",
+      "position": {
+        "x": 550.247,
+        "y": -2.223,
+        "z": 246.158
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        65
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "chemical_15",
+      "position": {
+        "x": 490.359,
+        "y": -3.69,
+        "z": 296.698
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        61
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "life_science_16",
+      "position": {
+        "x": 785.378,
+        "y": -5.769,
+        "z": 368.325
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        81
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "life_science_17",
+      "position": {
+        "x": 800.812,
+        "y": -4.003,
+        "z": 307.5
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        82
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "life_science_18",
+      "position": {
+        "x": 809.324,
+        "y": -2.071,
+        "z": 240.954
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        82
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "animal_center_22",
+      "position": {
+        "x": 892.932,
+        "y": -2.611,
+        "z": 259.55
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "humanities_23",
+      "position": {
+        "x": 655.575,
+        "y": -2.669,
+        "z": 261.542
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        70
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "humanities_24",
+      "position": {
+        "x": 669.387,
+        "y": -0.795,
+        "z": 196.971
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        70
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "humanities_25",
+      "position": {
+        "x": 681.316,
+        "y": 1.027,
+        "z": 134.212
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        73
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "science_lab_34",
+      "position": {
+        "x": -30.543,
+        "y": 16.567,
+        "z": -401.142
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "science_lab_35",
+      "position": {
+        "x": -106.709,
+        "y": 17.264,
+        "z": -425.129
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "science_36",
+      "position": {
+        "x": -90.244,
+        "y": 5.198,
+        "z": -9.482
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        27
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "science_37",
+      "position": {
+        "x": -75.071,
+        "y": 6.803,
+        "z": -64.752
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        28
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "science_38",
+      "position": {
+        "x": -61.78,
+        "y": 8.354,
+        "z": -118.211
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        29
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "art_39",
+      "position": {
+        "x": -153.613,
+        "y": 8.254,
+        "z": -114.747
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。"
+    },
+    {
+      "id": "art_40",
+      "position": {
+        "x": -149.907,
+        "y": 9.435,
+        "z": -155.448
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。"
+    },
+    {
+      "id": "art_41",
+      "position": {
+        "x": -143.886,
+        "y": 10.938,
+        "z": -207.219
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。"
+    },
+    {
+      "id": "arts_center_43",
+      "position": {
+        "x": -370.41,
+        "y": 9.797,
+        "z": -167.902
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。"
+    },
+    {
+      "id": "arts_center_44",
+      "position": {
+        "x": -303.34,
+        "y": 11.259,
+        "z": -218.278
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。"
+    },
+    {
+      "id": "sports_training_49",
+      "position": {
+        "x": -700.097,
+        "y": 13.783,
+        "z": -305.207
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        9
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "cnc_center_50",
+      "position": {
+        "x": -856.102,
+        "y": 11.787,
+        "z": -236.47
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "engineering_training_51",
+      "position": {
+        "x": -848.952,
+        "y": 13.989,
+        "z": -312.316
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "comprehensive_28",
+      "position": {
+        "x": 549.768,
+        "y": 9.725,
+        "z": -165.416
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "existing",
+      "geometryComponentIds": [
+        63
+      ],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。"
+    },
+    {
+      "id": "stadium_west",
+      "position": {
+        "x": 993.9145240929107,
+        "y": 9.833693301673215,
+        "z": -169.1718789332098
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 参考运动场面已补建，全部场界范围显式排除植被。"
+    },
+    {
+      "id": "stadium_east",
+      "position": {
+        "x": -594.3713921727409,
+        "y": 8.573100840984548,
+        "z": -125.74510269341832
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "reference_reconstruction",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 参考运动场面已补建，全部场界范围显式排除植被。"
+    },
+    {
+      "id": "gate_south",
+      "position": {
+        "x": 240.5,
+        "z": 195.4,
+        "y": -0.749
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_existing_gate_anchor_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "gate_west",
+      "position": {
+        "x": 1018.777,
+        "z": 114.633,
+        "y": 1.595
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_existing_gate_anchor_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "gate_northwest",
+      "position": {
+        "x": 507.377,
+        "z": -355.367,
+        "y": 15.239
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_and_existing_gate_anchor_matched",
+      "modelStatus": "existing",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "gate_northeast",
+      "position": {
+        "x": -400.6,
+        "y": 20.042,
+        "z": -520.83
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "dormitory_northwest",
+      "position": {
+        "x": 674.642,
+        "y": 11.364,
+        "z": -221.887
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "dormitory_northcentral",
+      "position": {
+        "x": -107.893,
+        "y": 14.305,
+        "z": -323.192
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "dormitory_northeast",
+      "position": {
+        "x": -650.407,
+        "y": 17.839,
+        "z": -444.967
+      },
+      "positionVerified": true,
+      "confidence": "official_plan_registered_approximate",
+      "modelStatus": "map_only",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。"
+    },
+    {
+      "id": "dormitory_phase6",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "positionVerified": false,
+      "confidence": "identity_high_location_unverified",
+      "modelStatus": "missing",
+      "geometryComponentIds": [],
+      "locationEvidence": "官方照片/文字证实实体存在，尚未确认该照片与地图具体栋位的对应。"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+NTU Traffic Twin — 首期研究场景设计与验收
+冻结日期：2026-11-05
+
+范围与来源
+恢复网络来自 F:\Project\Carla_SUMO\simulations\NTU\NTU_road_step1.net.xml（与原 Unity 项目中的副本 SHA256 相同），原文件未修改。
+边界2156.13×1311.23 SUMO米，投影UTM51N，局部XY保存netOffset和地理边界。该矩形仅是网络范围，不是校园产权边界，周边城市道路完整性未知。
+NTU_road_fixed.osm 由 ogr2osm 1.2.0 导出、upload=false；它是本地GIS数据转成OSM格式，不能宣称已证实来自OpenStreetMap在线下载。
+同目录另有WGS84的NTU_AOI.shp、道路SHP、XODR与CityEngine资产；AOI来源和真实校界未独立核实，暂不作为硬裁剪掩膜。
+
+路网审计
+507条普通边、577条普通车道；25个netconvert自动猜测信号，非现场核实配时。
+312条边允许passenger，其中强连通分量大小300/6/6；需求只使用300条边主分量。
+152条service边仅允许delivery/行人/自行车；43条footway仅行人。未扩大车辆权限，未添加猜测连接。
+源net所有普通车道为13.89m/s（约50km/h）；旁边ntu.typ.xml含100km/h通用干道默认值，但它不是当前net的实际速度。
+原ntu.rou.xml有55辆车；权限与连接审查结果在network-audit.json中。
+
+研究假设与可复现条件
+专用scenarios/ntu_research.net.xml只将允许passenger的车道速度上限截为6.94m/s（约25km/h），保留原连接、权限、25个信号及其自动配时。
+这是校园范围演示的统一研究假设，非现场法定限速；行人/服务路默认参数也未经实测。
+车辆为research_car/passenger，长4.5m、minGap2.5m、tau1s、accel1.5、decel4.5、sigma0.35、speedFactor1、speedDev0，全部是显式模型参数。
+700条可通候选OD采用固定种子生成。立即沿同一道路反向折返的随机端点路线被排除，以免产生不合理的随机掉头；不是根据算法成绩筛选路线。
+种子20261105，步长1s，需求时段0–600s，统一终止1800s。teleport=-1禁止自动移走堵塞车辆。
+
+正式场景（仅reports/validated中的结果对应最终参数）
+daily：120辆，全网分散合成OD。
+peak：240辆，全网分散合成OD。
+event：90辆，55%从经过候选瓶颈的OD池抽取，其余分散。此场景总量更小但空间更集中，跨场景数量差不能当作算法收益。
+event共同事件：边 --970#3 在150–450s限为0.8m/s，450s恢复6.94m/s。事件由event.add.xml的variableSpeedSign施加，对所有策略完全相同。
+选取该边只因为常用且38条候选OD可找到绕行替代，不代表实际校园事故/封路点。替代路径证据存network-audit.json。
+
+调参记录与边界
+最初每日120/高峰480/事件480，事件80%集中，固定路径下严重积压；用于排查压力和排空期限，不作为正式算法报告。
+随后排除了随机立即掉头，测试了多档需求和降速强度；按课堂展示稳定性冻结120/240/90及1800s。旧pilot、balanced、final字样试跑日志保留，正式报告只读scenario-validation.json及reports/validated。
+调参目的不是证明某策略必优；每个策略应使用同一场景路由、事件、种子、起止时间，增加多随机种子重复后才能作稳健结论。
+
+正式验收
+SUMO1.22.0，三个配置严格XML校验均exit0；全部error日志0字节，碰撞0、传送0。
+daily：120需求、120到达、0运行、0待发。
+peak：240需求、240到达、0运行、0待发。
+event：90需求、89到达、1运行、0待发；最后一辆是有限时域未完成，不可静默删除。
+daily同种子重跑，逐车depart/arrival/duration/waiting/timeLoss/routeLength/departDelay指纹完全一致。
+未完成车辆的历时和延误是下界；到达车辆均值必须同时报告完成率、运行数和待发数，不能单独用到达均值宣称算法收益。
+
+再现
+python tools/prepare_scenarios.py
+python tools/validate_scenarios.py
+生成器只写独立研究目录，验证器将SUMO_HOME、PROJ_LIB、PROJ_DATA在子进程内指向真实SUMO安装；不修改系统环境变量。
+API桥接及Unity展示由bridge.py/TrafficTwinClient负责；网络原始坐标不由此脚本转换为校园模型坐标。
+
+官方技术依据
+https://sumo.dlr.de/docs/Simulation/Routing.html
+https://sumo.dlr.de/docs/Tools/Trip.html
+https://sumo.dlr.de/docs/Simulation/Traffic_Lights.html

@@ -1,0 +1,465 @@
+{
+  "sourcePlan": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+  "calibrationNote": "官方平面图与Unity实际导入网格用7个建筑中心、3个校门拟合；10点最大残差18.7模型单位。模型与旧平面图不是测绘数据，比例和真北未经核验。39–41艺术系馆与43–44艺术中心按官方轮廓/照片补参考体量，高度估计。",
+  "regions": [
+    {
+      "id": "canteen_1",
+      "sourceUrl": "https://alumni.ntu.edu.cn/xyh/xyh/item/?curr=1&id=141",
+      "note": "Existing imported footprint matched to official plan; finishes photo-informed, no dimensional survey or geometry deformation.",
+      "verified": true,
+      "min": {
+        "x": 652.833984375,
+        "y": 4.5745391845703125,
+        "z": -44.726829528808594
+      },
+      "max": {
+        "x": 741.18701171875,
+        "y": 6.263374328613281,
+        "z": 17.45266342163086
+      },
+      "geometryComponentIds": [
+        75
+      ]
+    },
+    {
+      "id": "canteen_2",
+      "sourceUrl": "https://hqbzb.ntu.edu.cn/2024/1227/c2679a258245/page.htm",
+      "note": "Existing imported footprint matched to official plan; finishes photo-informed, no dimensional survey or geometry deformation.",
+      "verified": true,
+      "min": {
+        "x": 130.468994140625,
+        "y": 10.939126968383789,
+        "z": -272.19903564453125
+      },
+      "max": {
+        "x": 246.24200439453125,
+        "y": 12.866445541381836,
+        "z": -201.80398559570312
+      },
+      "geometryComponentIds": [
+        44
+      ]
+    },
+    {
+      "id": "canteen_3",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291898/page.htm",
+      "note": "Existing imported footprint matched to official plan; finishes photo-informed, no dimensional survey or geometry deformation.",
+      "verified": true,
+      "min": {
+        "x": -409.2969970703125,
+        "y": 14.450996398925781,
+        "z": -435.4122314453125
+      },
+      "max": {
+        "x": -310.51300048828125,
+        "y": 17.604202270507812,
+        "z": -322.7860107421875
+      },
+      "geometryComponentIds": [
+        16
+      ]
+    },
+    {
+      "id": "library",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2016/0711/c3355a82769/page.htm",
+      "note": "Existing imported footprint matched to official plan; finishes photo-informed, no dimensional survey or geometry deformation.",
+      "verified": true,
+      "min": {
+        "x": 370.77197265625,
+        "y": 6.712074279785156,
+        "z": -194.94754028320312
+      },
+      "max": {
+        "x": 529.3099975585938,
+        "y": 10.623985290527344,
+        "z": -56.184326171875
+      },
+      "geometryComponentIds": [
+        58
+      ]
+    },
+    {
+      "id": "gymnasium",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291904/page.htm",
+      "note": "Existing imported footprint matched to official plan; finishes photo-informed, no dimensional survey or geometry deformation.",
+      "verified": true,
+      "min": {
+        "x": -757.425048828125,
+        "y": 7.0386481285095215,
+        "z": -234.9976806640625
+      },
+      "max": {
+        "x": -662.75,
+        "y": 11.786561965942383,
+        "z": -67.43457794189453
+      },
+      "geometryComponentIds": [
+        10
+      ]
+    },
+    {
+      "id": "fanzeng_gallery",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2016/0711/c3355a82768/page.htm",
+      "note": "Existing imported footprint matched to official plan; finishes photo-informed, no dimensional survey or geometry deformation.",
+      "verified": true,
+      "min": {
+        "x": -369.8800048828125,
+        "y": 5.1375322341918945,
+        "z": -69.64633178710938
+      },
+      "max": {
+        "x": -304.6209716796875,
+        "y": 6.986739158630371,
+        "z": -1.942169189453125
+      },
+      "geometryComponentIds": [
+        17
+      ]
+    }
+  ],
+  "referenceBuildings": [
+    {
+      "id": "art_39",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -127.52,
+          "y": 8.829,
+          "z": -134.544
+        },
+        {
+          "x": -184.804,
+          "y": 8.974,
+          "z": -139.561
+        },
+        {
+          "x": -193.635,
+          "y": 7.958,
+          "z": -104.539
+        },
+        {
+          "x": -134.643,
+          "y": 7.757,
+          "z": -97.629
+        }
+      ],
+      "mapPixels": [
+        [
+          747,
+          386
+        ],
+        [
+          779,
+          384
+        ],
+        [
+          783,
+          403
+        ],
+        [
+          750,
+          406
+        ]
+      ],
+      "estimatedHeight": 18,
+      "raisedBase": 0,
+      "roofRise": 0.25,
+      "style": 1
+    },
+    {
+      "id": "art_40",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -119.79,
+          "y": 10.276,
+          "z": -184.422
+        },
+        {
+          "x": -175.278,
+          "y": 10.421,
+          "z": -189.398
+        },
+        {
+          "x": -182.921,
+          "y": 9.027,
+          "z": -141.371
+        },
+        {
+          "x": -127.52,
+          "y": 8.829,
+          "z": -134.544
+        }
+      ],
+      "mapPixels": [
+        [
+          744,
+          359
+        ],
+        [
+          775,
+          357
+        ],
+        [
+          778,
+          383
+        ],
+        [
+          747,
+          386
+        ]
+      ],
+      "estimatedHeight": 22,
+      "raisedBase": 0,
+      "roofRise": 0.25,
+      "style": 1
+    },
+    {
+      "id": "art_41",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -110.264,
+          "y": 11.723,
+          "z": -234.26
+        },
+        {
+          "x": -169.256,
+          "y": 11.924,
+          "z": -241.169
+        },
+        {
+          "x": -176.813,
+          "y": 10.583,
+          "z": -194.995
+        },
+        {
+          "x": -117.908,
+          "y": 10.329,
+          "z": -186.233
+        }
+      ],
+      "mapPixels": [
+        [
+          740,
+          332
+        ],
+        [
+          773,
+          329
+        ],
+        [
+          776,
+          354
+        ],
+        [
+          743,
+          358
+        ]
+      ],
+      "estimatedHeight": 24,
+      "raisedBase": 0,
+      "roofRise": 0.25,
+      "style": 1
+    },
+    {
+      "id": "art_gallery_corridor",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -106.76,
+          "y": 11.667,
+          "z": -232.326
+        },
+        {
+          "x": -117.446,
+          "y": 11.728,
+          "z": -234.424
+        },
+        {
+          "x": -138.148,
+          "y": 7.813,
+          "z": -99.563
+        },
+        {
+          "x": -127.461,
+          "y": 7.752,
+          "z": -97.465
+        }
+      ],
+      "mapPixels": [
+        [
+          738,
+          333
+        ],
+        [
+          744,
+          332
+        ],
+        [
+          752,
+          405
+        ],
+        [
+          746,
+          406
+        ]
+      ],
+      "estimatedHeight": 6.5,
+      "raisedBase": 0,
+      "roofRise": 0.15,
+      "style": 1
+    },
+    {
+      "id": "arts_center_44",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -264.419,
+          "y": 11.987,
+          "z": -243.343
+        },
+        {
+          "x": -326.742,
+          "y": 12.351,
+          "z": -255.891
+        },
+        {
+          "x": -337.803,
+          "y": 11.067,
+          "z": -211.65
+        },
+        {
+          "x": -273.858,
+          "y": 10.594,
+          "z": -195.358
+        }
+      ],
+      "mapPixels": [
+        [
+          826,
+          329
+        ],
+        [
+          861,
+          323
+        ],
+        [
+          866,
+          347
+        ],
+        [
+          830,
+          355
+        ]
+      ],
+      "estimatedHeight": 22,
+      "raisedBase": 0,
+      "roofRise": 4.0,
+      "style": 2
+    },
+    {
+      "id": "arts_center_43",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -345.679,
+          "y": 10.641,
+          "z": -196.999
+        },
+        {
+          "x": -391.929,
+          "y": 10.941,
+          "z": -207.325
+        },
+        {
+          "x": -404.379,
+          "y": 8.797,
+          "z": -133.454
+        },
+        {
+          "x": -363.69,
+          "y": 8.393,
+          "z": -119.547
+        }
+      ],
+      "mapPixels": [
+        [
+          870,
+          355
+        ],
+        [
+          896,
+          350
+        ],
+        [
+          901,
+          390
+        ],
+        [
+          878,
+          397
+        ]
+      ],
+      "estimatedHeight": 20,
+      "raisedBase": 0,
+      "roofRise": 3.5,
+      "style": 2
+    },
+    {
+      "id": "arts_center_bridge",
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm",
+      "note": "Official campus plan traced approximately; photo-informed massing, estimated height in model units, not surveyed BIM.",
+      "footprint": [
+        {
+          "x": -328.651,
+          "y": 11.168,
+          "z": -215.149
+        },
+        {
+          "x": -346.433,
+          "y": 11.288,
+          "z": -219.263
+        },
+        {
+          "x": -367.486,
+          "y": 10.494,
+          "z": -191.936
+        },
+        {
+          "x": -348.603,
+          "y": 9.944,
+          "z": -172.965
+        }
+      ],
+      "mapPixels": [
+        [
+          861,
+          345
+        ],
+        [
+          871,
+          343
+        ],
+        [
+          882,
+          358
+        ],
+        [
+          871,
+          368
+        ]
+      ],
+      "estimatedHeight": 16,
+      "raisedBase": 9.5,
+      "roofRise": 0.2,
+      "style": 2
+    }
+  ]
+}

@@ -1,0 +1,1868 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-11-05",
+  "campus": "南通大学啬园校区",
+  "map": {
+    "pageUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+    "imageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+    "localImage": "Docs/ResearchAssets/official-sfl-campus-map.png",
+    "width": 1363,
+    "height": 964,
+    "coordinateSystem": "image-pixels-top-left-x-right-y-down",
+    "originalSurveyDate": "unknown",
+    "publicationEvidence": "外国语学院2025-04-09页面使用；电气与自动化学院2026-03-21页面另有同底图。",
+    "crossCheckPage": "https://dqxy.ntu.edu.cn/2026/0321/c1570a287730/page.htm"
+  },
+  "limitations": [
+    "mapNumber是官方平面图图例序号，不自动等于校方现行楼号。buildingNumber只填已有正文证据的号楼。",
+    "公开资料只证明某学院在该楼设有地址或开展活动，不证明独占整楼。旧年证据在notes/college中标明。",
+    "mapPixel是人工取图像中心，预计存在约5–12像素误差，不是入口或GIS测绘坐标。所有Unity世界坐标必须由模型与地图配准后另行确认。",
+    "图中规划/预留、临时建筑与当前实物可能不一致；未查到可直接下载的公开GIS矢量。官方校园地图页链接到gis.ntu.edu.cn。",
+    "照片为官方公开来源，发布日期不等于拍摄日期，group照片不能当作单栋立面证明。",
+    "食堂及服务开放时间、商户、学院实时搬迁、住宿分配均未实时核验。第一食堂2026年9月有在建工程消息。"
+  ],
+  "places": [
+    {
+      "id": "canteen_1",
+      "name": "第一食堂",
+      "category": "dining",
+      "mapNumber": "26",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校园餐饮服务；2026年9月官方消息提及在建工程，当前营业状态待现场确认。",
+      "aliases": [
+        "一食堂"
+      ],
+      "sourceUrl": "https://bwc.ntu.edu.cn/2026/0922/c4971a299449/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://alumni.ntu.edu.cn/xyh/xyh/item/?curr=1&id=141"
+      ],
+      "photoUrl": "https://alumni.ntu.edu.cn/upload/images/20171211/20171211155357896.jpg",
+      "photoResource": "SmartCampus/Photos/Canteen1",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 283,
+        "y": 441
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 700.193,
+        "y": 5.474,
+        "z": -15.534
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "图例26不是已核实的26号楼。 外观照片来自校友会历史夜景，URL含2017上传路径，拍摄日期未标；夜景灯光不是墙体实色，2026改造现状未核实。",
+      "geometryComponentIds": [
+        75
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "canteen_2",
+      "name": "第二食堂",
+      "category": "dining",
+      "mapNumber": "32",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校园餐饮服务；2026年3月开学检查提及该食堂。",
+      "aliases": [
+        "二食堂"
+      ],
+      "sourceUrl": "https://www.ntu.edu.cn/2026/0301/c30a286378/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://eic.fy.edu.tw/var/file/62/1062/img/2224/780969580.pdf",
+        "https://hqbzb.ntu.edu.cn/2024/1227/c2679a258245/page.htm"
+      ],
+      "photoUrl": "",
+      "photoResource": "SmartCampus/Photos/Canteen2",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 583,
+        "y": 326
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 186.871,
+        "y": 11.918,
+        "z": -237.517
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "图例32不是已核实的32号楼；营业时间、窗口和价格不在此次核验范围。 外观照片来自辅英科技大学官网保存的啬园校区介绍PDF第2页，PDF创建于2023年，照片拍摄日期未标；后勤2024活动照片交叉核对立面。",
+      "geometryComponentIds": [
+        44
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "canteen_3",
+      "name": "第三食堂",
+      "category": "dining",
+      "mapNumber": "45",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校园餐饮服务；建设处有具名外观照片。",
+      "aliases": [
+        "三食堂"
+      ],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291898/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291898/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/e0/46/1a273e154c2b800e85abb88d106b/ad093653-6a05-4b57-b1ba-c24a4b9c8b68.png",
+      "photoResource": "SmartCampus/Photos/Canteen3",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 875,
+        "y": 260
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -361.917,
+        "y": 16.095,
+        "z": -381.407
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "图例45不是已核实的45号楼；不把2023年新闻里的商户名单当成实时营业名单。 建设处参考照片页面发布于2026年，实际拍摄日期未标。",
+      "geometryComponentIds": [
+        16
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "library",
+      "name": "图书馆",
+      "category": "learning",
+      "mapNumber": "29",
+      "buildingNumber": "",
+      "college": "",
+      "function": "图书借阅、学习与文献信息服务。",
+      "aliases": [
+        "图文信息中心楼",
+        "图文信息楼"
+      ],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2016/0711/c3355a82769/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82769/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/8e/05/d55aec00434f989bbc5e027a1144/b25d2faa-c2ff-4521-a3b5-630f1cf0f450.jpg",
+      "photoResource": "SmartCampus/Photos/Library",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 418,
+        "y": 384
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 445.328,
+        "y": 8.782,
+        "z": -129.502
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "平面图写作图文信息中心楼；图例29不是已核实的29号楼。",
+      "geometryComponentIds": [
+        58
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "gymnasium",
+      "name": "体育馆",
+      "category": "sports",
+      "mapNumber": "48",
+      "buildingNumber": "",
+      "college": "",
+      "function": "室内体育教学、训练和比赛；官方报道2024年竣工。",
+      "aliases": [],
+      "sourceUrl": "https://news.ntu.edu.cn/2024/0601/c8092a236006/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291904/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/09/58/029662f440fd892ba2aa336a7906/57f11d47-7121-4142-a9e7-7a58f418ca89.jpg",
+      "photoResource": "SmartCampus/Photos/Gymnasium",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 1074,
+        "y": 379
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -708.245,
+        "y": 9.889,
+        "z": -167.645
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "实物建筑与平面图造型需结合2026年照片校准；地图底图可能早于竣工。 建设处参考照片页面发布于2026年，实际拍摄日期未标。",
+      "geometryComponentIds": [
+        10
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "service_center",
+      "name": "校园服务中心",
+      "category": "service",
+      "mapNumber": "31",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校园服务配套，具体柜台与营业项目待校方实时通知核对。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 507,
+        "y": 321
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 306.938,
+        "y": 11.807,
+        "z": -233.719
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "",
+      "geometryComponentIds": [
+        52
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "medical_center_33",
+      "name": "医疗服务中心",
+      "category": "service",
+      "mapNumber": "33",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校园医疗服务场所；此条用于地点识别，不提供诊疗/开放时间信息。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 628,
+        "y": 303
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 93.353,
+        "y": 13.149,
+        "z": -283.37
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "",
+      "geometryComponentIds": [
+        38,
+        40,
+        41
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "fanzeng_gallery_42",
+      "name": "范曾艺术馆",
+      "category": "culture",
+      "mapNumber": "42",
+      "buildingNumber": "",
+      "college": "",
+      "function": "文化艺术展陈。",
+      "aliases": [
+        "范曾艺术馆"
+      ],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2016/0711/c3355a82768/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82768/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/2b/16/e4203b804046a91dbdbd7ac6d9c0/e138891e-52c8-4e74-ae80-cf081d1203a3.jpg",
+      "photoResource": "SmartCampus/Photos/FanZengGallery",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 865,
+        "y": 440
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -337.113,
+        "y": 6.064,
+        "z": -35.876
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 此点为已核对建筑轮廓的实际Unity网格面积中心，非建筑入口。",
+      "confidence": "official_identity_and_unity_geometry_matched",
+      "notes": "建筑名称与位置均有官方图例；开放安排未核实。",
+      "geometryComponentIds": [
+        17
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_1",
+      "name": "1号教学楼",
+      "category": "teaching",
+      "mapNumber": "1",
+      "buildingNumber": "1",
+      "college": "",
+      "function": "公共教学空间。",
+      "aliases": [],
+      "sourceUrl": "https://www.ntu.edu.cn/2026/0301/c30a286378/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82766/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/98/c9/49e9038347bda8b62256e7e755b7/18cf1328-958c-42be-9340-dcef8c0e9c00.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 444,
+        "y": 571
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 400.464,
+        "y": -1.477,
+        "z": 220.489
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "整组照片仅用于参考公共教学楼外观，不证明每张照片是当前这一栋。",
+      "geometryComponentIds": [
+        54
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_2",
+      "name": "2号教学楼",
+      "category": "teaching",
+      "mapNumber": "2",
+      "buildingNumber": "2",
+      "college": "",
+      "function": "公共教学空间。",
+      "aliases": [],
+      "sourceUrl": "https://hqbzb.ntu.edu.cn/2682/list.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82766/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/98/c9/49e9038347bda8b62256e7e755b7/18cf1328-958c-42be-9340-dcef8c0e9c00.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 434,
+        "y": 541
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 421.024,
+        "y": 0.123,
+        "z": 165.342
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "整组照片仅用于参考公共教学楼外观，不证明每张照片是当前这一栋。",
+      "geometryComponentIds": [
+        60
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_3",
+      "name": "公共教学楼（图例3）",
+      "category": "teaching",
+      "mapNumber": "3",
+      "buildingNumber": "",
+      "college": "",
+      "function": "公共教学空间。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82766/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/98/c9/49e9038347bda8b62256e7e755b7/18cf1328-958c-42be-9340-dcef8c0e9c00.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 425,
+        "y": 514
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 439.528,
+        "y": 1.564,
+        "z": 115.71
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "整组照片仅用于参考公共教学楼外观，不证明每张照片是当前这一栋。",
+      "geometryComponentIds": [
+        60
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_4",
+      "name": "4号教学楼",
+      "category": "teaching",
+      "mapNumber": "4",
+      "buildingNumber": "4",
+      "college": "",
+      "function": "公共教学空间。",
+      "aliases": [],
+      "sourceUrl": "https://hqbzb.ntu.edu.cn/2026/0827/c2679a297524/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82766/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/98/c9/49e9038347bda8b62256e7e755b7/18cf1328-958c-42be-9340-dcef8c0e9c00.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 386,
+        "y": 509
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 509.987,
+        "y": 1.786,
+        "z": 108.05
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "整组照片仅用于参考公共教学楼外观，不证明每张照片是当前这一栋。",
+      "geometryComponentIds": [
+        60
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_5",
+      "name": "方肇周教学楼",
+      "category": "teaching",
+      "mapNumber": "5",
+      "buildingNumber": "5",
+      "college": "",
+      "function": "公共教学空间。",
+      "aliases": [
+        "方肇周楼",
+        "5号教学楼"
+      ],
+      "sourceUrl": "https://welcome.ntu.edu.cn/2019/0906/c502a48841/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82762/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/b1/5e/4a7cd172467f97d1217de0a422a7/d13af9fe-7bd8-485d-9a01-bac0ee1a9214.jpg",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 408,
+        "y": 483
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 472.743,
+        "y": 3.21,
+        "z": 58.998
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "5号教学楼的楼号由校方校园卡通知交叉验证。",
+      "geometryComponentIds": [
+        60
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_6",
+      "name": "6号楼·逸夫教学楼",
+      "category": "teaching",
+      "mapNumber": "6",
+      "buildingNumber": "6",
+      "college": "",
+      "function": "教学及学校办公空间。",
+      "aliases": [],
+      "sourceUrl": "https://yjs.ntu.edu.cn/_upload/article/files/5d/c8/c62e91dd4ee282fb23b5d9d1ec35/b151f60d-e001-4846-9e0e-ca8e09e80ee2.pdf",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82758/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/9c/69/fef6906742339b96a03abdefb9cc/b8208411-7422-4ca0-ae7c-94fea56642bf.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 577,
+        "y": 490
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 168.691,
+        "y": 3.035,
+        "z": 65.028
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "2026博士简章确认研究生招生办公室在逸夫6号楼；不是整楼专属用途。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "teaching_7",
+      "name": "7号楼·逸夫教学楼",
+      "category": "teaching",
+      "mapNumber": "7",
+      "buildingNumber": "7",
+      "college": "",
+      "function": "教学及学校办公空间。",
+      "aliases": [],
+      "sourceUrl": "https://hqbzb.ntu.edu.cn/2682/list.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82758/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/9c/69/fef6906742339b96a03abdefb9cc/b8208411-7422-4ca0-ae7c-94fea56642bf.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 582,
+        "y": 467
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 161.71,
+        "y": 4.278,
+        "z": 22.229
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "地图分栋编号；照片为逸夫楼组团参考。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "teaching_8",
+      "name": "逸夫教学楼（图例8）",
+      "category": "teaching",
+      "mapNumber": "8",
+      "buildingNumber": "",
+      "college": "",
+      "function": "教学及学校办公空间。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82758/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/9c/69/fef6906742339b96a03abdefb9cc/b8208411-7422-4ca0-ae7c-94fea56642bf.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 557,
+        "y": 420
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 210.678,
+        "y": 6.775,
+        "z": -63.784
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "地图分栋编号；照片为逸夫楼组团参考。",
+      "geometryComponentIds": [
+        43,
+        46
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "teaching_9",
+      "name": "9号楼·逸夫教学楼",
+      "category": "teaching",
+      "mapNumber": "9",
+      "buildingNumber": "9",
+      "college": "",
+      "function": "教学及学校办公空间。",
+      "aliases": [],
+      "sourceUrl": "https://welcome.ntu.edu.cn/2019/0906/c502a48841/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82758/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/9c/69/fef6906742339b96a03abdefb9cc/b8208411-7422-4ca0-ae7c-94fea56642bf.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 598,
+        "y": 440
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 135.325,
+        "y": 5.748,
+        "z": -28.428
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "地图分栋编号；照片为逸夫楼组团参考。",
+      "geometryComponentIds": [
+        43,
+        46
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "transport_10",
+      "name": "10号楼·图书文科楼",
+      "category": "teaching",
+      "mapNumber": "10",
+      "buildingNumber": "10",
+      "college": "交通与土木工程学院（2024公开地址）",
+      "function": "教学、科研及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjszs.ntu.edu.cn/2024/0428/c7623a233040/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 205,
+        "y": 740
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 814.924,
+        "y": -10.847,
+        "z": 543.266
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "地图名称为图书文科楼；学院地址证据为2024年，不代表整楼独占。",
+      "geometryComponentIds": [
+        85
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "electrical_11",
+      "name": "11号楼·建工电气楼",
+      "category": "teaching",
+      "mapNumber": "11",
+      "buildingNumber": "11",
+      "college": "电气与自动化学院",
+      "function": "教学、科研及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://dqxy.ntu.edu.cn/2026/0321/c1570a287730/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82765/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/a3/7c/c34651604c5690921a6917422020/8cf63045-22be-41f1-b6f1-46146e73aae0.jpg",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 339,
+        "y": 635
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 583.439,
+        "y": -5.043,
+        "z": 343.319
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "2026复试正文明确11号教学楼；电工楼官方照片作为外观参考。",
+      "geometryComponentIds": [
+        67
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "mechanical_12",
+      "name": "12号楼·机械电子楼",
+      "category": "teaching",
+      "mapNumber": "12",
+      "buildingNumber": "12",
+      "college": "机械工程学院（2024公开地址）",
+      "function": "教学、科研及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjszs.ntu.edu.cn/2024/0428/c7623a233040/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 360,
+        "y": 583
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 550.247,
+        "y": -2.223,
+        "z": 246.158
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "信息学院2024年也列12号楼，但2026材料已改34号楼，因此本目录不沿用其旧12号楼地址。",
+      "geometryComponentIds": [
+        65
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "chemical_15",
+      "name": "15号楼·化工纺织楼",
+      "category": "research",
+      "mapNumber": "15",
+      "buildingNumber": "15",
+      "college": "化学化工学院、纺织服装学院（2024公开地址）",
+      "function": "化学、纺织相关教学科研及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjszs.ntu.edu.cn/2024/0428/c7623a233040/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82763/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/c7/67/fd30a90d40eebdfb94427f9bfc1b/d2eebe8a-a7a8-4f7d-91e0-749b64c7ec03.jpg",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 392,
+        "y": 611
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 490.359,
+        "y": -3.69,
+        "z": 296.698
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "两个学院公开地址来自2024档案接收表；不代表整楼独占。",
+      "geometryComponentIds": [
+        61
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "life_science_16",
+      "name": "16号楼·生科楼组团",
+      "category": "research",
+      "mapNumber": "16",
+      "buildingNumber": "16",
+      "college": "特种医学研究院；药学院（后者为2024地址）",
+      "function": "生命与医学相关教学科研。",
+      "aliases": [],
+      "sourceUrl": "https://yjs.ntu.edu.cn/_upload/article/files/5d/c8/c62e91dd4ee282fb23b5d9d1ec35/b151f60d-e001-4846-9e0e-ca8e09e80ee2.pdf",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291906/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/03/16/50916a99487dacc53c807c4d5b39/ad95a80d-1a57-4330-93e8-6a388f63c763.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 226,
+        "y": 646
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 785.378,
+        "y": -5.769,
+        "z": 368.325
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "特种医学研究院2026材料明确16号楼；药学院由2024地址补充。",
+      "geometryComponentIds": [
+        81
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "life_science_17",
+      "name": "17号楼·生科楼组团",
+      "category": "research",
+      "mapNumber": "17",
+      "buildingNumber": "17",
+      "college": "公共卫生学院",
+      "function": "公共卫生相关教学科研与办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjs.ntu.edu.cn/_upload/article/files/5d/c8/c62e91dd4ee282fb23b5d9d1ec35/b151f60d-e001-4846-9e0e-ca8e09e80ee2.pdf",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291906/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/03/16/50916a99487dacc53c807c4d5b39/ad95a80d-1a57-4330-93e8-6a388f63c763.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 219,
+        "y": 613
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 800.812,
+        "y": -4.003,
+        "z": 307.5
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "2026博士简章明确17号楼；组团照片不证明单栋立面。",
+      "geometryComponentIds": [
+        82
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "life_science_18",
+      "name": "18号楼·生科楼组团",
+      "category": "research",
+      "mapNumber": "18",
+      "buildingNumber": "18",
+      "college": "生命科学学院",
+      "function": "生命科学相关教学科研与办公。",
+      "aliases": [],
+      "sourceUrl": "https://smkxxy.ntu.edu.cn/2026/0320/c2324a287615/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291906/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/03/16/50916a99487dacc53c807c4d5b39/ad95a80d-1a57-4330-93e8-6a388f63c763.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 216,
+        "y": 577
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 809.324,
+        "y": -2.071,
+        "z": 240.954
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "2026复试细则明确18号楼；不可误与36–38理科楼组团交换。",
+      "geometryComponentIds": [
+        82
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "animal_center_22",
+      "name": "22号楼·实验动物中心",
+      "category": "research",
+      "mapNumber": "22",
+      "buildingNumber": "22",
+      "college": "实验动物中心",
+      "function": "实验动物设施和科研服务。",
+      "aliases": [
+        "实验动物中心楼"
+      ],
+      "sourceUrl": "https://lac.ntu.edu.cn/10600/list.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 169,
+        "y": 586
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 892.932,
+        "y": -2.611,
+        "z": 259.55
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "中心官网明确啬园22号楼；不公开受限设施细节。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "humanities_23",
+      "name": "23号楼·文科楼组团",
+      "category": "teaching",
+      "mapNumber": "23",
+      "buildingNumber": "23",
+      "college": "文学院；继续教育学院",
+      "function": "文科教学及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://wxy.ntu.edu.cn/2026/0331/c9520a288319/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291905/page.htm",
+        "https://www.ntu.edu.cn/jxjy_8030/list.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/8f/49/23ffcdd644fda4b9f5c8be4efbb2/866ccf98-1a29-4221-8f35-b41dc8b70661.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 301,
+        "y": 590
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 655.575,
+        "y": -2.669,
+        "z": 261.542
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "文学院2026通知明确23楼；继续教育官网列23楼6楼。",
+      "geometryComponentIds": [
+        70
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "humanities_24",
+      "name": "24号楼·文科楼组团",
+      "category": "teaching",
+      "mapNumber": "24",
+      "buildingNumber": "24",
+      "college": "历史文化学院（法学院）；商学院（后者为2024地址）",
+      "function": "文科教学及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://zkb.ntu.edu.cn/2026/0630/c3370a294343/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291905/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/8f/49/23ffcdd644fda4b9f5c8be4efbb2/866ccf98-1a29-4221-8f35-b41dc8b70661.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 295,
+        "y": 555
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 669.387,
+        "y": -0.795,
+        "z": 196.971
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "2026二学历通知确认历史文化学院（法学院）24楼；不将共享楼宇归为单一学院。",
+      "geometryComponentIds": [
+        70
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "humanities_25",
+      "name": "25号楼·文科楼组团",
+      "category": "teaching",
+      "mapNumber": "25",
+      "buildingNumber": "25",
+      "college": "外国语学院；马克思主义学院（后者为2024地址）",
+      "function": "文科教学及学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291905/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/8f/49/23ffcdd644fda4b9f5c8be4efbb2/866ccf98-1a29-4221-8f35-b41dc8b70661.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 290,
+        "y": 521
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 681.316,
+        "y": 1.027,
+        "z": 134.212
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "外国语官网明确25号楼7楼；马克思主义学院来自2024地址。",
+      "geometryComponentIds": [
+        73
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "science_lab_34",
+      "name": "34号楼·科技实验楼",
+      "category": "research",
+      "mapNumber": "34",
+      "buildingNumber": "34",
+      "college": "信息科学技术学院",
+      "function": "信息科学教学科研与学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjs.ntu.edu.cn/_upload/article/files/5d/c8/c62e91dd4ee282fb23b5d9d1ec35/b151f60d-e001-4846-9e0e-ca8e09e80ee2.pdf",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291907/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/48/34/b35c04e64aea9cc64cf41d1985ad/1e7ddef5-cae0-4351-9686-43abf324f49a.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 700,
+        "y": 241
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -30.543,
+        "y": 16.567,
+        "z": -401.142
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "2026博士简章确认34号楼；相较2024档案表12号楼地址已有迁移证据。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "science_lab_35",
+      "name": "科技实验楼（图例35）",
+      "category": "research",
+      "mapNumber": "35",
+      "buildingNumber": "",
+      "college": "",
+      "function": "科研实验空间。",
+      "aliases": [],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291907/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291907/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/48/34/b35c04e64aea9cc64cf41d1985ad/1e7ddef5-cae0-4351-9686-43abf324f49a.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 743,
+        "y": 229
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -106.709,
+        "y": 17.264,
+        "z": -425.129
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "该照片是科技实验楼组团参考，未核实35栋的专属学院和实际楼号。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "science_36",
+      "name": "36号楼·理科楼组团",
+      "category": "teaching",
+      "mapNumber": "36",
+      "buildingNumber": "36",
+      "college": "数学与统计学院；物理科学与技术学院（后者为2024地址）",
+      "function": "理科教学科研与学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://sms.ntu.edu.cn/yjs/list.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 723,
+        "y": 453
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -90.244,
+        "y": 5.198,
+        "z": -9.482
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "数学与统计学院研究生教育页明确教学36号楼；物理学院为2024公开地址。",
+      "geometryComponentIds": [
+        27
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "science_37",
+      "name": "37号楼·理科楼组团",
+      "category": "teaching",
+      "mapNumber": "37",
+      "buildingNumber": "37",
+      "college": "体育科学学院（2024公开地址）",
+      "function": "教学科研与学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjszs.ntu.edu.cn/2024/0428/c7623a233040/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 716,
+        "y": 423
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -75.071,
+        "y": 6.803,
+        "z": -64.752
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "学院地址证据为2024年，未声称当前整楼专属。",
+      "geometryComponentIds": [
+        28
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "science_38",
+      "name": "38号楼·理科楼组团",
+      "category": "teaching",
+      "mapNumber": "38",
+      "buildingNumber": "38",
+      "college": "教育科学学院、地理科学学院、教师教育学院（2024公开地址）",
+      "function": "教学科研与学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjszs.ntu.edu.cn/2024/0428/c7623a233040/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 710,
+        "y": 394
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -61.78,
+        "y": 8.354,
+        "z": -118.211
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "学院地址证据为2024年；图例名称理科楼组团不能据此推断仅理科学院入驻。",
+      "geometryComponentIds": [
+        29
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "art_39",
+      "name": "39号楼·艺术系馆",
+      "category": "teaching",
+      "mapNumber": "39",
+      "buildingNumber": "39",
+      "college": "艺术学院",
+      "function": "艺术教学、创作与学术活动。",
+      "aliases": [],
+      "sourceUrl": "https://ysxy.ntu.edu.cn/4681/list.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/e6/44/b6fb56b74d45a2c828fadd7dcc2c/29feba6c-88b1-42e9-aabc-6bffcf59a34c.jpg",
+      "photoResource": "SmartCampus/Photos/ArtBuildings",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 761,
+        "y": 397
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -153.613,
+        "y": 8.254,
+        "z": -114.747
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。",
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "notes": "艺术学院2026讲座列表出现39号楼；整组照片用于参考。 建设处参考照片页面发布于2026年，实际拍摄日期未标。 三维体量为官方图/照片参考重建，非测绘模型；高度为估计。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "art_40",
+      "name": "40号楼·艺术系馆",
+      "category": "teaching",
+      "mapNumber": "40",
+      "buildingNumber": "40",
+      "college": "艺术学院（2024公开地址）",
+      "function": "艺术教学、创作与学院办公。",
+      "aliases": [],
+      "sourceUrl": "https://yjszs.ntu.edu.cn/2024/0428/c7623a233040/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/e6/44/b6fb56b74d45a2c828fadd7dcc2c/29feba6c-88b1-42e9-aabc-6bffcf59a34c.jpg",
+      "photoResource": "SmartCampus/Photos/ArtBuildings",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 760,
+        "y": 375
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -149.907,
+        "y": 9.435,
+        "z": -155.448
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。",
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "notes": "艺术学院2024档案地址为40号楼；非整楼独占声明。 建设处参考照片页面发布于2026年，实际拍摄日期未标。 三维体量为官方图/照片参考重建，非测绘模型；高度为估计。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "art_41",
+      "name": "艺术系馆（图例41）",
+      "category": "teaching",
+      "mapNumber": "41",
+      "buildingNumber": "",
+      "college": "",
+      "function": "艺术教学和创作空间。",
+      "aliases": [],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291908/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/e6/44/b6fb56b74d45a2c828fadd7dcc2c/29feba6c-88b1-42e9-aabc-6bffcf59a34c.jpg",
+      "photoResource": "SmartCampus/Photos/ArtBuildings",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 758,
+        "y": 347
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -143.886,
+        "y": 10.938,
+        "z": -207.219
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。",
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "notes": "本条仅按地图图例及官方组团名称；实际41号楼称呼未另有正文证据。 建设处参考照片页面发布于2026年，实际拍摄日期未标。 三维体量为官方图/照片参考重建，非测绘模型；高度为估计。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "arts_center_43",
+      "name": "艺术中心东部（图例43）",
+      "category": "culture",
+      "mapNumber": "43",
+      "buildingNumber": "",
+      "college": "",
+      "function": "艺术活动场所。",
+      "aliases": [],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/2c/55/448a43be4f93b726ab692411e96e/0913d882-2081-48ad-834a-ffc41e5e38fe.jpg",
+      "photoResource": "SmartCampus/Photos/ArtsCenter",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 883,
+        "y": 371
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -370.41,
+        "y": 9.797,
+        "z": -167.902
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。",
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "notes": "东西部是为地图辨识增加的位置说明，不是校方独立楼名。 建设处参考照片页面发布于2026年，实际拍摄日期未标。 三维体量为官方图/照片参考重建，非测绘模型；高度为估计。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "arts_center_44",
+      "name": "艺术中心西部（图例44）",
+      "category": "culture",
+      "mapNumber": "44",
+      "buildingNumber": "",
+      "college": "",
+      "function": "艺术活动场所。",
+      "aliases": [],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291909/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/2c/55/448a43be4f93b726ab692411e96e/0913d882-2081-48ad-834a-ffc41e5e38fe.jpg",
+      "photoResource": "SmartCampus/Photos/ArtsCenter",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 847,
+        "y": 343
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -303.34,
+        "y": 11.259,
+        "z": -218.278
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 原OBJ此处无楼体，本次依官方图示轮廓和建设处照片补参考体量；高度和立面细节为估计。",
+      "confidence": "official_plan_and_photo_reference_reconstruction",
+      "notes": "东西部是为地图辨识增加的位置说明，不是校方独立楼名。 建设处参考照片页面发布于2026年，实际拍摄日期未标。 三维体量为官方图/照片参考重建，非测绘模型；高度为估计。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "sports_training_49",
+      "name": "体育训练馆",
+      "category": "sports",
+      "mapNumber": "49",
+      "buildingNumber": "",
+      "college": "",
+      "function": "体育训练场所；按官方平面图图例。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 1070,
+        "y": 301
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -700.097,
+        "y": 13.783,
+        "z": -305.207
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "未另查当前具体管理和开放安排。",
+      "geometryComponentIds": [
+        9
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "cnc_center_50",
+      "name": "数控分中心",
+      "category": "research",
+      "mapNumber": "50",
+      "buildingNumber": "",
+      "college": "",
+      "function": "数控实践教学设施；按官方平面图图例。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 1155,
+        "y": 340
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -856.102,
+        "y": 11.787,
+        "z": -236.47
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "当前楼号/设备和学院分配未核实。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "engineering_training_51",
+      "name": "工程训练中心",
+      "category": "research",
+      "mapNumber": "51",
+      "buildingNumber": "",
+      "college": "",
+      "function": "工程实践训练设施；按官方平面图图例。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 1153,
+        "y": 299
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -848.952,
+        "y": 13.989,
+        "z": -312.316
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "当前开放安排未核实。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "comprehensive_28",
+      "name": "综合楼",
+      "category": "service",
+      "mapNumber": "28",
+      "buildingNumber": "",
+      "college": "",
+      "function": "综合服务配套。",
+      "aliases": [],
+      "sourceUrl": "https://hqbzb.ntu.edu.cn/2682/list.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 371,
+        "y": 361
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 549.768,
+        "y": 9.725,
+        "z": -165.416
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 已与对应原模型楼体/相连组团核对；组团内分栋点仍按官方图示示意。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "后勤常用电话页提及综合楼经营服务等，未核实当前全部租户。",
+      "geometryComponentIds": [
+        63
+      ],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "stadium_west",
+      "name": "西侧田径场",
+      "category": "sports",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "室外田径与球类运动。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 126,
+        "y": 353
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 993.9145240929107,
+        "y": 9.833693301673215,
+        "z": -169.1718789332098
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 参考运动场面已补建，全部场界范围显式排除植被。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "位置由图中400米跑道辨识；名称中的西侧为方位描述。 本次按官方图补跑道与内场参考面；线道、球场标线为示意，不宣称标准400米或测绘尺寸。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "stadium_east",
+      "name": "东侧田径场",
+      "category": "sports",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "室外田径与球类运动。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 1008,
+        "y": 397
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -594.3713921727409,
+        "y": 8.573100840984548,
+        "z": -125.74510269341832
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。 参考运动场面已补建，全部场界范围显式排除植被。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "位置由图中跑道辨识；名称中的东侧为方位描述。 本次按官方图补跑道与内场参考面；线道、球场标线为示意，不宣称标准400米或测绘尺寸。",
+      "geometryComponentIds": [],
+      "modelStatus": "reference_reconstruction"
+    },
+    {
+      "id": "gate_south",
+      "name": "南门",
+      "category": "gate",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校区出入口；开放和通行规则以学校通知为准。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "SmartCampus/Photos/SouthGate",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 531,
+        "y": 553
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 240.5,
+        "z": 195.4,
+        "y": -0.749
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_and_existing_gate_anchor_matched",
+      "notes": "官方图上直接标注南门；选取道路与校界交点。",
+      "geometryComponentIds": [],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "gate_west",
+      "name": "西门",
+      "category": "gate",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校区出入口；开放和通行规则以学校通知为准。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 105,
+        "y": 513
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 1018.777,
+        "z": 114.633,
+        "y": 1.595
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_and_existing_gate_anchor_matched",
+      "notes": "由西侧校界道路开口辨识；不是通行权限承诺。",
+      "geometryComponentIds": [],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "gate_northwest",
+      "name": "北侧西部校门",
+      "category": "gate",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校区出入口；开放和通行规则以学校通知为准。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 405,
+        "y": 256
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 507.377,
+        "z": -355.367,
+        "y": 15.239
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_and_existing_gate_anchor_matched",
+      "notes": "2025外国语官方图用北门箭头指示该处；2026复试正文提北1门，但本图未逐门编号。",
+      "geometryComponentIds": [],
+      "modelStatus": "existing"
+    },
+    {
+      "id": "gate_northeast",
+      "name": "北侧东部校门",
+      "category": "gate",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "校区出入口；开放和通行规则以学校通知为准。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 909,
+        "y": 181
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -400.6,
+        "y": 20.042,
+        "z": -520.83
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "由北侧东部道路出入口辨识；尚未用具名照片独立证明是否北二门。 本次依据官方图的东侧北门校正；旧场景“北2门”锚点错位，未沿用。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "dormitory_northwest",
+      "name": "西北学生公寓组团",
+      "category": "residence",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "学生住宿。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2016/0711/c3355a82767/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/ff/be/895d90e64b84b3d75c5f5e480676/9c38ab91-ffde-44c9-88a7-78c6fbb96b02.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": {
+        "x": 303,
+        "y": 329
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 674.642,
+        "y": 11.364,
+        "z": -221.887
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "地图能区分学生公寓与教学楼；此次未逐栋核对公寓号、性别、学院住宿分配。组团照片不证明拍摄于此中心。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "dormitory_northcentral",
+      "name": "北部学生公寓组团",
+      "category": "residence",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "学生住宿。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 741,
+        "y": 284
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -107.893,
+        "y": 14.305,
+        "z": -323.192
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "只表示地图上学生公寓集合，未逐栋核验公寓号。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "dormitory_northeast",
+      "name": "东北学生公寓组团",
+      "category": "residence",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "学生住宿。",
+      "aliases": [],
+      "sourceUrl": "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp"
+      ],
+      "photoUrl": "",
+      "photoResource": "",
+      "photoScope": "building",
+      "mapPixel": {
+        "x": 1046,
+        "y": 225
+      },
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": -650.407,
+        "y": 17.839,
+        "z": -444.967
+      },
+      "positionVerified": true,
+      "locationEvidence": "官方平面图经10个锚点配准到Unity导入模型；人工图示定位，不是入口/GPS/测绘。锚点残差约2–19模型单位。",
+      "confidence": "official_plan_registered_approximate",
+      "notes": "不把六期公寓照片自动归到具体某一栋；需要现场/校方楼栋表补充。",
+      "geometryComponentIds": [],
+      "modelStatus": "map_only"
+    },
+    {
+      "id": "dormitory_phase6",
+      "name": "六期学生公寓",
+      "category": "residence",
+      "mapNumber": "",
+      "buildingNumber": "",
+      "college": "",
+      "function": "学生住宿；建设处存在具名照片。",
+      "aliases": [],
+      "sourceUrl": "https://jjc.ntu.edu.cn/2026/0528/c3355a291903/page.htm",
+      "additionalSources": [
+        "https://sfl.ntu.edu.cn/2025/0409/c4445a263121/page.psp",
+        "https://jjc.ntu.edu.cn/2026/0528/c3355a291903/page.htm"
+      ],
+      "photoUrl": "https://jjc.ntu.edu.cn/_upload/article/images/85/88/b663d52047fd942815088b9ec99e/4b7dfd3e-9790-431b-ad63-b536f6583eea.jpg",
+      "photoResource": "",
+      "photoScope": "group",
+      "mapPixel": null,
+      "mapImageUrl": "https://sfl.ntu.edu.cn/_upload/article/images/9d/64/4334274044aba99bd5a3b89b343a/b2556bf0-ddac-49a2-a0bf-63677286aed1.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "positionVerified": false,
+      "locationEvidence": "官方照片/文字证实实体存在，尚未确认该照片与地图具体栋位的对应。",
+      "confidence": "identity_high_location_unverified",
+      "notes": "本条仅照片证据，未认定其与北部哪个具体公寓编号对应，不能生成地图定位。",
+      "geometryComponentIds": [],
+      "modelStatus": "missing"
+    }
+  ],
+  "sourceDate": "2026-11-05",
+  "modelMetersPerUnit": 0,
+  "modelNorthYawDegrees": 0,
+  "northVerified": false,
+  "calibrationNote": "官方平面图与Unity实际导入网格用7个建筑中心、3个校门拟合；10点最大残差18.7模型单位。模型与旧平面图不是测绘数据，比例和真北未经核验。39–41艺术系馆与43–44艺术中心按官方轮廓/照片补参考体量，高度估计。",
+  "newStudentTourIds": [
+    "gate_south",
+    "library",
+    "teaching_5",
+    "canteen_1",
+    "canteen_2",
+    "service_center",
+    "canteen_3",
+    "gymnasium"
+  ]
+}

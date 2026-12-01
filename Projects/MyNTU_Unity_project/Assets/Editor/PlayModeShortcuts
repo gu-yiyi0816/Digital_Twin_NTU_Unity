@@ -1,0 +1,10 @@
+using UnityEditor;
+
+public static class PlayModeShortcuts
+{
+    [MenuItem("Tools/Toggle Play Mode %#p")] // Ctrl + Shift + P
+    public static void TogglePlayMode()
+    {
+        EditorApplication.isPlaying = !EditorApplication.isPlaying;
+    }
+}

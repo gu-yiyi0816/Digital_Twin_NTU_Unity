@@ -1,0 +1,77 @@
+{
+  "sourceNotice": "历史虚拟摄像头部署经完整父级变换与旧坐标转换逆运算，匹配当前SUMO研究路网；不是现实摄像头或实时视频。站位与参数沿用历史配置，方向朝关联路口。360度表示逻辑全向检测范围，不代表单幅透视画面具备360度视野；没有遮挡建模或图像AI检测。",
+  "sites": [
+    {
+      "id": "OBS_01",
+      "name": "瓶颈上游观察点",
+      "legacyCameraId": "CAM_ENTRANCE_-695",
+      "junctionId": "-695",
+      "x": 1020.12612,
+      "y": 599.88892,
+      "height": 10,
+      "range": 75,
+      "fieldOfView": 360,
+      "heading": 55.571
+    },
+    {
+      "id": "OBS_02",
+      "name": "瓶颈下游观察点",
+      "legacyCameraId": "CAM_ENTRANCE_-129",
+      "junctionId": "-129",
+      "x": 924.58617,
+      "y": 554.97874,
+      "height": 10,
+      "range": 75,
+      "fieldOfView": 360,
+      "heading": 55.568
+    },
+    {
+      "id": "OBS_03",
+      "name": "研究观察点 03",
+      "legacyCameraId": "CAM_ENTRANCE_-199",
+      "junctionId": "-199",
+      "x": 2136.99593,
+      "y": 1272.0191,
+      "height": 10,
+      "range": 75,
+      "fieldOfView": 360,
+      "heading": 55.575
+    },
+    {
+      "id": "OBS_04",
+      "name": "研究观察点 04",
+      "legacyCameraId": "CAM_ENTRANCE_-110",
+      "junctionId": "-110",
+      "x": 25.09599,
+      "y": 1016.00875,
+      "height": 10,
+      "range": 75,
+      "fieldOfView": 360,
+      "heading": 55.57
+    },
+    {
+      "id": "OBS_05",
+      "name": "研究观察点 05",
+      "legacyCameraId": "CAM_-83_02",
+      "junctionId": "-83",
+      "x": 171.87517,
+      "y": 45.29018,
+      "height": 10,
+      "range": 60.000004,
+      "fieldOfView": 360,
+      "heading": 295.672
+    },
+    {
+      "id": "OBS_06",
+      "name": "研究观察点 06",
+      "legacyCameraId": "CAM_ENTRANCE_-807",
+      "junctionId": "-807",
+      "x": 1795.65615,
+      "y": 616.66881,
+      "height": 10,
+      "range": 75,
+      "fieldOfView": 360,
+      "heading": 55.569
+    }
+  ]
+}
