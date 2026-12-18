@@ -41,8 +41,8 @@ Research/NTUTrafficTwin/reports/player_*/
 Research/NTUTrafficTwin/reports/showcase_renderer_*/
 Research/NTUTrafficTwin/reports/vision_player_*/
 
-# 发布包（二进制）
-Releases/**/*.zip
+# 发布包与发布说明（不公开）
+Releases/
 
 # 单独发布的开源仓库副本
 Showcase/NTUCampusUI/GitHub/
